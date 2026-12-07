@@ -4,6 +4,8 @@
 
 Companion repository for the book *Computer-Aided Drawing For Chemical Compounds*, a step-by-step guide to drawing chemical structures with **ChemDraw 18** for first- and second-year university students.
 
+**Authors:** Assist. Prof. Dr. Esraa Jaffar Baker, Assist. Prof. Yasmin Makki Mohialden, Assist. Prof. Dr. Roaa Majid Abdul-Amir – Mustansiriyah University, Baghdad, Iraq.
+
 This repository holds the exercise files of each chapter: the editable ChemDraw documents that students build in the worked examples, guided exercises and practice tasks, so they can check their own work.
 
 ## Repository structure
@@ -74,4 +76,6 @@ The script writes every file again, reads each `.cdxml` back and checks that the
 
 ## Authors
 
-- Yasmin Makki Mohialden – Department of Computer Science, College of Science, Mustansiriyah University
+- **Assist. Prof. Dr. Esraa Jaffar Baker** – Department of Computer Science, College of Science, Mustansiriyah University, Baghdad, Iraq
+- **Assist. Prof. Yasmin Makki Mohialden** – Department of Computer Science, College of Science, Mustansiriyah University, Baghdad, Iraq
+- **Assist. Prof. Dr. Roaa Majid Abdul-Amir** – Department of Chemistry, College of Science, Mustansiriyah University, Baghdad, Iraq

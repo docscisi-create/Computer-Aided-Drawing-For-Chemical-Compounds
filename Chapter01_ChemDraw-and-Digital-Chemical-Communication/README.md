@@ -52,3 +52,6 @@ Each GIF repeats the steps of the exercise in the book, one click at a time, in 
 4. Run **Structure → Check Structure** – there should be no warnings.
 
 > طريقة الاستخدام: نفّذ التمرين بنفسك أولًا حسب خطوات الكتاب واحفظ ملفك، ثم افتح ملف `.cdxml` المقابل هنا وقارن رسمك به، وتحقق من الصيغة والكتلة من نافذة Analysis.
+
+---
+*Computer-Aided Drawing For Chemical Compounds* – Esraa Jaffar Baker, Yasmin Makki Mohialden and Roaa Majid Abdul-Amir, Mustansiriyah University, Baghdad, Iraq.

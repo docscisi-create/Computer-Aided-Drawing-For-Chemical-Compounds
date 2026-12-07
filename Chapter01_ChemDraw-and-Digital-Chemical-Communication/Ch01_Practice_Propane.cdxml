@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
 <CDXML
- CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds)"
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
  Name="Ch01_Practice_Propane.cdxml"
  BoundingBox="74.00 128.40 110.94 191.00"
  LabelFont="3" LabelSize="10" LabelFace="96"

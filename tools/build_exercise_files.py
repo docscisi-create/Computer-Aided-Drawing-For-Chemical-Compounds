@@ -276,7 +276,7 @@ def cdxml_for(ex: dict, mols: list[Chem.Mol]) -> str:
     return f"""<?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
 <CDXML
- CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds)"
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
  Name="{ex['file']}.cdxml"
  BoundingBox="{bb}"
  LabelFont="{FONT_ID}" LabelSize="{LABEL_SIZE}" LabelFace="{FACE_FORMULA}"
