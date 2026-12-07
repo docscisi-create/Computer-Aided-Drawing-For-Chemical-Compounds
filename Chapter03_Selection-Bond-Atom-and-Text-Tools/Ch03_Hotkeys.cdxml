@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds)"
+ Name="Ch03_Hotkeys.cdxml"
+ BoundingBox="74.00 127.29 124.10 177.00"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="80.00 140.00" Z="12" AS="N" Element="7" NumHydrogens="2" NeedsClean="yes"><t id="13" p="65.00 143.60" LabelJustification="Right" LabelAlignment="Right"><s font="3" size="10" color="0" face="96">H2N</s></t></n>
+<n id="14" p="93.61 144.71" Z="14" AS="N"/>
+<n id="15" p="104.49 135.29" Z="15" AS="N"/>
+<n id="16" p="118.10 140.00" Z="16" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="17" p="114.50 143.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="96">OH</s></t></n>
+<b id="18" Z="18" B="12" E="14"/>
+<b id="19" Z="19" B="14" E="15"/>
+<b id="20" Z="20" B="15" E="16"/>
+</fragment>
+<t id="21" p="99.05 174.00" Z="21" Justification="Center" CaptionJustification="Center"><s font="3" size="10" color="0" face="0">2-Aminoethanol</s></t>
+</page>
+</CDXML>
