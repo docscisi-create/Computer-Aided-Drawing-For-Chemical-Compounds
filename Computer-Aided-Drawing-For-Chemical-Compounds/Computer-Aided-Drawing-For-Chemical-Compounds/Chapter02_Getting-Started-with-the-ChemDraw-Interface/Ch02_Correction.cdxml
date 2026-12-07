@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds)"
+ Name="Ch02_Correction.cdxml"
+ BoundingBox="74.00 127.29 124.10 152.71"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="80.00 140.00" Z="12" AS="N"/>
+<n id="13" p="93.61 135.29" Z="13" AS="N"/>
+<n id="14" p="104.49 144.71" Z="14" AS="N"/>
+<n id="15" p="118.10 140.00" Z="15" AS="N"/>
+<b id="16" Z="16" B="12" E="13"/>
+<b id="17" Z="17" B="13" E="14"/>
+<b id="18" Z="18" B="14" E="15"/>
+</fragment>
+</page>
+</CDXML>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds)"
+ Name="Ch03_Practice.cdxml"
+ BoundingBox="74.00 117.60 334.80 191.00"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="80.00 143.60" Z="12" AS="N"/>
+<n id="13" p="92.47 136.40" Z="13" AS="N"/>
+<n id="14" p="104.94 143.60" Z="14" AS="N"/>
+<b id="15" Z="15" B="12" E="13" Order="2"/>
+<b id="16" Z="16" B="13" E="14"/>
+</fragment>
+<t id="17" p="92.47 174.00" Z="17" Justification="Center" CaptionJustification="Center"><s font="3" size="10" color="0" face="0">Propene</s></t>
+<t id="18" p="92.47 188.00" Z="18" Justification="Center" CaptionJustification="Center"><s font="3" size="10" color="0" face="96">C3H6</s></t>
+<fragment id="19">
+<n id="20" p="190.00 140.00" Z="20" AS="N"/>
+<n id="21" p="203.61 135.29" Z="21" AS="N"/>
+<n id="22" p="214.49 144.71" Z="22" AS="N"/>
+<n id="23" p="228.10 140.00" Z="23" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="24" p="224.50 143.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="96">OH</s></t></n>
+<b id="25" Z="25" B="20" E="21"/>
+<b id="26" Z="26" B="21" E="22"/>
+<b id="27" Z="27" B="22" E="23"/>
+</fragment>
+<t id="28" p="209.05 174.00" Z="28" Justification="Center" CaptionJustification="Center"><s font="3" size="10" color="0" face="0">Propan-1-ol</s></t>
+<t id="29" p="209.05 188.00" Z="29" Justification="Center" CaptionJustification="Center"><s font="3" size="10" color="0" face="96">C3H8O</s></t>
+<fragment id="30">
+<n id="31" p="300.00 140.00" Z="31" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="32" p="296.40 143.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="96">H</s></t></n>
+<n id="33" p="314.40 140.00" Z="33" AS="N" Element="7" NumHydrogens="0" NeedsClean="yes" Charge="1"><t id="34" p="310.80 143.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="96">N+</s></t></n>
+<n id="35" p="328.80 140.00" Z="35" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="36" p="325.20 143.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="96">H</s></t></n>
+<n id="37" p="314.40 154.40" Z="37" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="38" p="310.80 158.00" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="96">H</s></t></n>
+<n id="39" p="314.40 125.60" Z="39" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="40" p="310.80 129.20" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="96">H</s></t></n>
+<b id="41" Z="41" B="31" E="33"/>
+<b id="42" Z="42" B="33" E="35"/>
+<b id="43" Z="43" B="33" E="37"/>
+<b id="44" Z="44" B="33" E="39"/>
+</fragment>
+<t id="45" p="314.40 174.00" Z="45" Justification="Center" CaptionJustification="Center"><s font="3" size="10" color="0" face="0">Ammonium ion</s></t>
+<t id="46" p="314.40 188.00" Z="46" Justification="Center" CaptionJustification="Center"><s font="3" size="10" color="0" face="96">NH4+</s></t>
+</page>
+</CDXML>
