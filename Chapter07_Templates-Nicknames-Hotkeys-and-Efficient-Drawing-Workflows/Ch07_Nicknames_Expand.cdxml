@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch07_Nicknames_Expand.cdxml"
+ BoundingBox="60.00 80.00 328.90 344.20"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="112.50 89.00" Z="12" AS="N" NodeType="Nickname" NeedsClean="yes"><fragment id="13"><n id="14" p="112.50 89.00" Z="14"/><n id="15" p="112.50 103.40" Z="15" NodeType="ExternalConnectionPoint"/><b id="16" Z="16" B="15" E="14"/></fragment><t id="17" p="108.35 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Me</s></t></n>
+<n id="18" p="112.50 103.40" Z="18" AS="N"/>
+<n id="19" p="100.03 110.60" Z="19" AS="N"/>
+<n id="20" p="100.03 125.00" Z="20" AS="N"/>
+<n id="21" p="112.50 132.20" Z="21" AS="N" Element="7" NumHydrogens="0" NeedsClean="yes"><t id="22" p="109.10 135.80" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">N</s></t></n>
+<n id="23" p="124.97 125.00" Z="23" AS="N"/>
+<n id="24" p="124.97 110.60" Z="24" AS="N"/>
+<b id="25" Z="25" B="12" E="18"/>
+<b id="26" Z="26" B="18" E="19"/>
+<b id="27" Z="27" B="19" E="20" Order="2"/>
+<b id="28" Z="28" B="20" E="21"/>
+<b id="29" Z="29" B="21" E="23" Order="2"/>
+<b id="30" Z="30" B="23" E="24"/>
+<b id="31" Z="31" B="24" E="18" Order="2"/>
+</fragment>
+<t id="32" p="112.50 155.20" Z="32" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">4-Methylpyridine (Me)</s></t>
+<t id="33" p="112.50 169.20" Z="33" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">6</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">7</s><s font="3" size="10" color="0" face="0">N</s></t>
+<fragment id="34">
+<n id="35" p="245.75 86.00" Z="35" AS="N"/>
+<n id="36" p="245.75 100.40" Z="36" AS="N"/>
+<n id="37" p="233.28 107.60" Z="37" AS="N"/>
+<n id="38" p="233.28 122.00" Z="38" AS="N"/>
+<n id="39" p="245.75 129.20" Z="39" AS="N" Element="7" NumHydrogens="0" NeedsClean="yes"><t id="40" p="242.35 132.80" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">N</s></t></n>
+<n id="41" p="258.22 122.00" Z="41" AS="N"/>
+<n id="42" p="258.22 107.60" Z="42" AS="N"/>
+<b id="43" Z="43" B="35" E="36"/>
+<b id="44" Z="44" B="36" E="37"/>
+<b id="45" Z="45" B="37" E="38" Order="2"/>
+<b id="46" Z="46" B="38" E="39"/>
+<b id="47" Z="47" B="39" E="41" Order="2"/>
+<b id="48" Z="48" B="41" E="42"/>
+<b id="49" Z="49" B="42" E="36" Order="2"/>
+</fragment>
+<t id="50" p="245.75 155.20" Z="50" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">after Expand Label</s></t>
+<t id="51" p="245.75 169.20" Z="51" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">6</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">7</s><s font="3" size="10" color="0" face="0">N</s></t>
+<fragment id="52">
+<n id="53" p="77.83 247.20" Z="53" AS="N"/>
+<n id="54" p="77.83 261.60" Z="54" AS="N"/>
+<n id="55" p="90.30 268.80" Z="55" AS="N"/>
+<n id="56" p="102.77 261.60" Z="56" AS="N"/>
+<n id="57" p="102.77 247.20" Z="57" AS="N"/>
+<n id="58" p="90.30 240.00" Z="58" AS="N"/>
+<n id="59" p="90.30 225.60" Z="59" AS="N" NodeType="Nickname" NeedsClean="yes"><fragment id="60"><n id="61" p="90.30 225.60" Z="61"/><n id="62" p="102.77 218.40" Z="62"/><n id="63" p="102.77 204.00" Z="63"/><n id="64" p="90.30 196.80" Z="64"/><n id="65" p="77.83 204.00" Z="65"/><n id="66" p="77.83 218.40" Z="66"/><n id="67" p="90.30 240.00" Z="67" NodeType="ExternalConnectionPoint"/><b id="68" Z="68" B="61" E="62" Order="2"/><b id="69" Z="69" B="62" E="63"/><b id="70" Z="70" B="63" E="64" Order="2"/><b id="71" Z="71" B="64" E="65"/><b id="72" Z="72" B="65" E="66" Order="2"/><b id="73" Z="73" B="66" E="61"/><b id="74" Z="74" B="67" E="61"/></fragment><t id="75" p="86.90 229.20" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Ph</s></t></n>
+<b id="76" Z="76" B="53" E="54"/>
+<b id="77" Z="77" B="54" E="55" Order="2"/>
+<b id="78" Z="78" B="55" E="56"/>
+<b id="79" Z="79" B="56" E="57" Order="2"/>
+<b id="80" Z="80" B="57" E="58"/>
+<b id="81" Z="81" B="58" E="59"/>
+<b id="82" Z="82" B="58" E="53" Order="2"/>
+</fragment>
+<t id="83" p="90.30 297.20" Z="83" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Biphenyl (Ph)</s></t>
+<t id="84" p="90.30 311.20" Z="84" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">12</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s></t>
+<fragment id="85">
+<n id="86" p="188.88 258.60" Z="86" AS="N"/>
+<n id="87" p="188.88 273.00" Z="87" AS="N"/>
+<n id="88" p="201.35 280.20" Z="88" AS="N"/>
+<n id="89" p="213.82 273.00" Z="89" AS="N"/>
+<n id="90" p="213.82 258.60" Z="90" AS="N"/>
+<n id="91" p="201.35 251.40" Z="91" AS="N"/>
+<n id="92" p="201.35 237.00" Z="92" AS="N"/>
+<n id="93" p="213.82 229.80" Z="93" AS="N"/>
+<n id="94" p="213.82 215.40" Z="94" AS="N"/>
+<n id="95" p="201.35 208.20" Z="95" AS="N"/>
+<n id="96" p="188.88 215.40" Z="96" AS="N"/>
+<n id="97" p="188.88 229.80" Z="97" AS="N"/>
+<b id="98" Z="98" B="86" E="87"/>
+<b id="99" Z="99" B="87" E="88" Order="2"/>
+<b id="100" Z="100" B="88" E="89"/>
+<b id="101" Z="101" B="89" E="90" Order="2"/>
+<b id="102" Z="102" B="90" E="91"/>
+<b id="103" Z="103" B="91" E="92"/>
+<b id="104" Z="104" B="92" E="93" Order="2"/>
+<b id="105" Z="105" B="93" E="94"/>
+<b id="106" Z="106" B="94" E="95" Order="2"/>
+<b id="107" Z="107" B="95" E="96"/>
+<b id="108" Z="108" B="96" E="97" Order="2"/>
+<b id="109" Z="109" B="91" E="86" Order="2"/>
+<b id="110" Z="110" B="97" E="92"/>
+</fragment>
+<t id="111" p="201.35 297.20" Z="111" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">after Expand Label</s></t>
+<t id="112" p="201.35 311.20" Z="112" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">12</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s></t>
+<t id="113" p="60.00 341.20" Z="113" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Expanding a label changes the drawing, not the formula.</s></t>
+</page>
+</CDXML>

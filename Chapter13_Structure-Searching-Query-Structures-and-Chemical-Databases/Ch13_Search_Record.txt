@@ -1,0 +1,8 @@
+SEARCH RECORD
+Database:  classroom collection (Ch07_Benzene_Family) – classroom classification exercise
+Query:     benzene ring (Ch13_Benzene_Query.cdxml / .mol)
+Mode:      substructure
+Filters:   none
+Date:      ____________
+Results:   toluene – match; phenol – match; aniline – match; cyclohexane – no match
+Note:      no real database was searched; never invent database results.

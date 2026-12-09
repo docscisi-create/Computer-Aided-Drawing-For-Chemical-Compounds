@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch04_Fused.cdxml"
+ BoundingBox="60.00 80.00 380.48 211.40"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="137.82 115.40" Z="12" AS="N"/>
+<n id="13" p="137.82 101.00" Z="13" AS="N"/>
+<n id="14" p="125.35 93.80" Z="14" AS="N"/>
+<n id="15" p="112.88 101.00" Z="15" AS="N"/>
+<n id="16" p="100.41 93.80" Z="16" AS="N"/>
+<n id="17" p="87.94 101.00" Z="17" AS="N"/>
+<n id="18" p="75.47 93.80" Z="18" AS="N"/>
+<n id="19" p="63.00 101.00" Z="19" AS="N"/>
+<n id="20" p="63.00 115.40" Z="20" AS="N"/>
+<n id="21" p="75.47 122.60" Z="21" AS="N"/>
+<n id="22" p="87.94 115.40" Z="22" AS="N"/>
+<n id="23" p="100.41 122.60" Z="23" AS="N"/>
+<n id="24" p="112.88 115.40" Z="24" AS="N"/>
+<n id="25" p="125.35 122.60" Z="25" AS="N"/>
+<b id="26" Z="26" B="12" E="13" Order="2"/>
+<b id="27" Z="27" B="13" E="14"/>
+<b id="28" Z="28" B="14" E="15" Order="2"/>
+<b id="29" Z="29" B="15" E="16"/>
+<b id="30" Z="30" B="16" E="17" Order="2"/>
+<b id="31" Z="31" B="17" E="18"/>
+<b id="32" Z="32" B="18" E="19" Order="2"/>
+<b id="33" Z="33" B="19" E="20"/>
+<b id="34" Z="34" B="20" E="21" Order="2"/>
+<b id="35" Z="35" B="21" E="22"/>
+<b id="36" Z="36" B="22" E="23" Order="2"/>
+<b id="37" Z="37" B="23" E="24"/>
+<b id="38" Z="38" B="24" E="25" Order="2"/>
+<b id="39" Z="39" B="25" E="12"/>
+<b id="40" Z="40" B="24" E="15"/>
+<b id="41" Z="41" B="22" E="17"/>
+</fragment>
+<t id="42" p="100.41 150.40" Z="42" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Anthracene</s></t>
+<t id="43" p="100.41 164.40" Z="43" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">14</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s></t>
+<t id="44" p="100.41 178.40" Z="44" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">linear fusion</s></t>
+<fragment id="45">
+<n id="46" p="240.45 126.20" Z="46" AS="N"/>
+<n id="47" p="240.45 111.80" Z="47" AS="N"/>
+<n id="48" p="227.98 104.60" Z="48" AS="N"/>
+<n id="49" p="215.51 111.80" Z="49" AS="N"/>
+<n id="50" p="215.51 126.20" Z="50" AS="N"/>
+<n id="51" p="227.98 133.40" Z="51" AS="N"/>
+<n id="52" p="203.04 133.40" Z="52" AS="N"/>
+<n id="53" p="190.57 126.20" Z="53" AS="N"/>
+<n id="54" p="190.57 111.80" Z="54" AS="N"/>
+<n id="55" p="178.10 104.60" Z="55" AS="N"/>
+<n id="56" p="178.10 90.20" Z="56" AS="N"/>
+<n id="57" p="190.57 83.00" Z="57" AS="N"/>
+<n id="58" p="203.04 90.20" Z="58" AS="N"/>
+<n id="59" p="203.04 104.60" Z="59" AS="N"/>
+<b id="60" Z="60" B="46" E="47" Order="2"/>
+<b id="61" Z="61" B="47" E="48"/>
+<b id="62" Z="62" B="48" E="49" Order="2"/>
+<b id="63" Z="63" B="49" E="50"/>
+<b id="64" Z="64" B="50" E="51" Order="2"/>
+<b id="65" Z="65" B="50" E="52"/>
+<b id="66" Z="66" B="52" E="53" Order="2"/>
+<b id="67" Z="67" B="53" E="54"/>
+<b id="68" Z="68" B="54" E="55" Order="2"/>
+<b id="69" Z="69" B="55" E="56"/>
+<b id="70" Z="70" B="56" E="57" Order="2"/>
+<b id="71" Z="71" B="57" E="58"/>
+<b id="72" Z="72" B="58" E="59" Order="2"/>
+<b id="73" Z="73" B="51" E="46"/>
+<b id="74" Z="74" B="59" E="54"/>
+<b id="75" Z="75" B="59" E="49"/>
+</fragment>
+<t id="76" p="209.27 150.40" Z="76" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Phenanthrene</s></t>
+<t id="77" p="209.27 164.40" Z="77" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">14</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s></t>
+<t id="78" p="209.27 178.40" Z="78" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">angular fusion</s></t>
+<t id="79" p="60.00 208.40" Z="79" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Same formula, C</s><s font="3" size="10" color="0" face="32">14</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s><s font="3" size="10" color="0" face="0">: only the way the third ring is fused differs.</s></t>
+</page>
+</CDXML>

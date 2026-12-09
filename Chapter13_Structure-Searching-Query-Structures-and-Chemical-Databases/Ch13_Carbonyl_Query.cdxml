@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch13_Carbonyl_Query.cdxml"
+ BoundingBox="60.00 80.00 236.40 143.00"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="138.80 89.00" Z="12" AS="N"/>
+<n id="13" p="153.20 89.00" Z="13" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="14" p="149.80 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<b id="15" Z="15" B="12" E="13" Order="2"/>
+</fragment>
+<t id="16" p="148.20 112.00" Z="16" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Carbonyl query (C=O)</s></t>
+<t id="17" p="148.20 126.00" Z="17" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">open positions on carbon = any group</s></t>
+<t id="18" p="148.20 140.00" Z="18" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">mode: substructure</s></t>
+</page>
+</CDXML>

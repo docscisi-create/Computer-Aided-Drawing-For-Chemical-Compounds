@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch13_Benzene_Query.cdxml"
+ BoundingBox="60.00 80.00 156.40 145.80"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="120.67 104.60" Z="12" AS="N"/>
+<n id="13" p="120.67 90.20" Z="13" AS="N"/>
+<n id="14" p="108.20 83.00" Z="14" AS="N"/>
+<n id="15" p="95.73 90.20" Z="15" AS="N"/>
+<n id="16" p="95.73 104.60" Z="16" AS="N"/>
+<n id="17" p="108.20 111.80" Z="17" AS="N"/>
+<b id="18" Z="18" B="12" E="13"/>
+<b id="19" Z="19" B="13" E="14" Order="2"/>
+<b id="20" Z="20" B="14" E="15"/>
+<b id="21" Z="21" B="15" E="16" Order="2"/>
+<b id="22" Z="22" B="16" E="17"/>
+<b id="23" Z="23" B="17" E="12" Order="2"/>
+</fragment>
+<t id="24" p="108.20 128.80" Z="24" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Benzene ring query</s></t>
+<t id="25" p="108.20 142.80" Z="25" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">mode: substructure</s></t>
+</page>
+</CDXML>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch10_NMR.cdxml"
+ BoundingBox="60.00 82.00 591.90 268.80"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 631.90 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="72.93 167.80" Z="12" AS="N"/>
+<n id="13" p="85.40 160.60" Z="13" AS="N"/>
+<n id="14" p="97.87 167.80" Z="14" AS="N"/>
+<n id="15" p="85.40 146.20" Z="15" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="16" p="82.00 149.80" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<b id="17" Z="17" B="12" E="13"/>
+<b id="18" Z="18" B="13" E="14"/>
+<b id="19" Z="19" B="13" E="15" Order="2"/>
+</fragment>
+<t id="20" p="85.40 191.80" Z="20" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Propanone</s></t>
+<t id="21" p="85.40 205.80" Z="21" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">3</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">6</s><s font="3" size="10" color="0" face="0">O</s></t>
+<t id="22" p="65.14 175.80" Z="22" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="5" face="1">a</s></t>
+<t id="23" p="105.66 175.80" Z="23" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="5" face="1">a</s></t>
+<t id="24" p="91.76 157.74" Z="24" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="5" face="1">b</s></t>
+<graphic id="25" Z="25" BoundingBox="386.80 174.00 136.80 174.00" GraphicType="Line"/>
+<graphic id="26" Z="26" BoundingBox="386.80 177.00 386.80 174.00" GraphicType="Line"/>
+<graphic id="27" Z="27" BoundingBox="329.98 177.00 329.98 174.00" GraphicType="Line"/>
+<graphic id="28" Z="28" BoundingBox="273.16 177.00 273.16 174.00" GraphicType="Line"/>
+<graphic id="29" Z="29" BoundingBox="216.35 177.00 216.35 174.00" GraphicType="Line"/>
+<graphic id="30" Z="30" BoundingBox="159.53 177.00 159.53 174.00" GraphicType="Line"/>
+<graphic id="31" Z="31" BoundingBox="151.91 146.10 151.91 174.00" GraphicType="Line" color="5"/>
+<graphic id="32" Z="32" BoundingBox="351.80 112.00 351.80 174.00" GraphicType="Line" color="5"/>
+<t id="33" p="386.80 187.00" Z="33" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="9" color="0" face="0">0</s></t>
+<t id="34" p="329.98 187.00" Z="34" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="9" color="0" face="0">50</s></t>
+<t id="35" p="273.16 187.00" Z="35" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="9" color="0" face="0">100</s></t>
+<t id="36" p="216.35 187.00" Z="36" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="9" color="0" face="0">150</s></t>
+<t id="37" p="159.53 187.00" Z="37" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="9" color="0" face="0">200</s></t>
+<t id="38" p="261.80 202.00" Z="38" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="9" color="0" face="0">δ / ppm</s></t>
+<t id="39" p="151.91 142.10" Z="39" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="9" color="5" face="1">b</s></t>
+<t id="40" p="351.80 108.00" Z="40" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="9" color="5" face="1">a</s></t>
+<t id="41" p="261.80 92.00" Z="41" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">predicted spectrum – </s><s font="3" size="10" color="0" face="64">13</s><s font="3" size="10" color="0" face="0">C-NMR of propanone</s></t>
+<t id="42" p="60.00 235.80" Z="42" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Two signals: a = the two CH</s><s font="3" size="10" color="0" face="32">3</s><s font="3" size="10" color="0" face="0"> carbons (about 31 ppm), b = the C=O carbon (about 207 ppm).</s></t>
+<t id="43" p="60.00 250.80" Z="43" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="4" face="0">Teaching values. Replace with the spectrum from Structure &gt; Predict 13C-NMR Shifts in your ChemDraw 18,</s></t>
+<t id="44" p="60.00 265.80" Z="44" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="4" face="0">and label it 'predicted, ChemDraw 18'. Never present it as a measured spectrum.</s></t>
+</page>
+</CDXML>

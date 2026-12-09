@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch13_Classification.cdxml"
+ BoundingBox="60.00 80.00 539.60 196.20"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 579.60 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="78.55 86.00" Z="12" AS="N"/>
+<n id="13" p="78.55 100.40" Z="13" AS="N"/>
+<n id="14" p="66.08 107.60" Z="14" AS="N"/>
+<n id="15" p="66.08 122.00" Z="15" AS="N"/>
+<n id="16" p="78.55 129.20" Z="16" AS="N"/>
+<n id="17" p="91.02 122.00" Z="17" AS="N"/>
+<n id="18" p="91.02 107.60" Z="18" AS="N"/>
+<b id="19" Z="19" B="12" E="13"/>
+<b id="20" Z="20" B="13" E="14" Order="2" color="4"/>
+<b id="21" Z="21" B="14" E="15" color="4"/>
+<b id="22" Z="22" B="15" E="16" Order="2" color="4"/>
+<b id="23" Z="23" B="16" E="17" color="4"/>
+<b id="24" Z="24" B="17" E="18" Order="2" color="4"/>
+<b id="25" Z="25" B="18" E="13" color="4"/>
+</fragment>
+<t id="26" p="78.55 149.20" Z="26" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Toluene</s></t>
+<t id="27" p="78.55 163.20" Z="27" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="6" face="0">match</s></t>
+<fragment id="28">
+<n id="29" p="146.90 89.00" Z="29" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="30" p="143.50 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<n id="31" p="146.90 103.40" Z="31" AS="N"/>
+<n id="32" p="134.43 110.60" Z="32" AS="N"/>
+<n id="33" p="134.43 125.00" Z="33" AS="N"/>
+<n id="34" p="146.90 132.20" Z="34" AS="N"/>
+<n id="35" p="159.37 125.00" Z="35" AS="N"/>
+<n id="36" p="159.37 110.60" Z="36" AS="N"/>
+<b id="37" Z="37" B="29" E="31"/>
+<b id="38" Z="38" B="31" E="32" Order="2" color="4"/>
+<b id="39" Z="39" B="32" E="33" color="4"/>
+<b id="40" Z="40" B="33" E="34" Order="2" color="4"/>
+<b id="41" Z="41" B="34" E="35" color="4"/>
+<b id="42" Z="42" B="35" E="36" Order="2" color="4"/>
+<b id="43" Z="43" B="36" E="31" color="4"/>
+</fragment>
+<t id="44" p="146.90 149.20" Z="44" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Phenol</s></t>
+<t id="45" p="146.90 163.20" Z="45" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="6" face="0">match</s></t>
+<fragment id="46">
+<n id="47" p="212.17 89.00" Z="47" AS="N" Element="7" NumHydrogens="2" NeedsClean="yes"><t id="48" p="208.77 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">NH</s><s font="3" size="10" color="0" face="32">2</s></t></n>
+<n id="49" p="212.17 103.40" Z="49" AS="N"/>
+<n id="50" p="199.70 110.60" Z="50" AS="N"/>
+<n id="51" p="199.70 125.00" Z="51" AS="N"/>
+<n id="52" p="212.17 132.20" Z="52" AS="N"/>
+<n id="53" p="224.64 125.00" Z="53" AS="N"/>
+<n id="54" p="224.64 110.60" Z="54" AS="N"/>
+<b id="55" Z="55" B="47" E="49"/>
+<b id="56" Z="56" B="49" E="50" Order="2" color="4"/>
+<b id="57" Z="57" B="50" E="51" color="4"/>
+<b id="58" Z="58" B="51" E="52" Order="2" color="4"/>
+<b id="59" Z="59" B="52" E="53" color="4"/>
+<b id="60" Z="60" B="53" E="54" Order="2" color="4"/>
+<b id="61" Z="61" B="54" E="49" color="4"/>
+</fragment>
+<t id="62" p="213.50 149.20" Z="62" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Aniline</s></t>
+<t id="63" p="213.50 163.20" Z="63" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="6" face="0">match</s></t>
+<fragment id="64">
+<n id="65" p="306.31 114.80" Z="65" AS="N"/>
+<n id="66" p="306.31 100.40" Z="66" AS="N"/>
+<n id="67" p="293.84 93.20" Z="67" AS="N"/>
+<n id="68" p="281.37 100.40" Z="68" AS="N"/>
+<n id="69" p="281.37 114.80" Z="69" AS="N"/>
+<n id="70" p="293.84 122.00" Z="70" AS="N"/>
+<b id="71" Z="71" B="65" E="66"/>
+<b id="72" Z="72" B="66" E="67"/>
+<b id="73" Z="73" B="67" E="68"/>
+<b id="74" Z="74" B="68" E="69"/>
+<b id="75" Z="75" B="69" E="70"/>
+<b id="76" Z="76" B="70" E="65"/>
+</fragment>
+<t id="77" p="293.84 149.20" Z="77" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Cyclohexane</s></t>
+<t id="78" p="293.84 163.20" Z="78" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="4" face="0">no match</s></t>
+<t id="79" p="60.00 193.20" Z="79" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Query: benzene ring, substructure.  Classroom classification exercise – no database was searched.</s></t>
+</page>
+</CDXML>

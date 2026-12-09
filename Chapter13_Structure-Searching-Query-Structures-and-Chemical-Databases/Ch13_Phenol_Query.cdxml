@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch13_Phenol_Query.cdxml"
+ BoundingBox="60.00 80.00 461.00 166.20"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="167.60 89.00" Z="12" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="13" p="164.20 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<n id="14" p="167.60 103.40" Z="14" AS="N"/>
+<n id="15" p="155.13 110.60" Z="15" AS="N"/>
+<n id="16" p="155.13 125.00" Z="16" AS="N"/>
+<n id="17" p="167.60 132.20" Z="17" AS="N"/>
+<n id="18" p="180.07 125.00" Z="18" AS="N"/>
+<n id="19" p="180.07 110.60" Z="19" AS="N"/>
+<b id="20" Z="20" B="12" E="14"/>
+<b id="21" Z="21" B="14" E="15" Order="2"/>
+<b id="22" Z="22" B="15" E="16"/>
+<b id="23" Z="23" B="16" E="17" Order="2"/>
+<b id="24" Z="24" B="17" E="18"/>
+<b id="25" Z="25" B="18" E="19" Order="2"/>
+<b id="26" Z="26" B="19" E="14"/>
+</fragment>
+<t id="27" p="167.60 149.20" Z="27" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Phenol query</s></t>
+<t id="28" p="167.60 163.20" Z="28" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="4" face="0">too narrow: toluene and aniline do not match</s></t>
+<fragment id="29">
+<n id="30" p="397.57 114.80" Z="30" AS="N"/>
+<n id="31" p="397.57 100.40" Z="31" AS="N"/>
+<n id="32" p="385.10 93.20" Z="32" AS="N"/>
+<n id="33" p="372.63 100.40" Z="33" AS="N"/>
+<n id="34" p="372.63 114.80" Z="34" AS="N"/>
+<n id="35" p="385.10 122.00" Z="35" AS="N"/>
+<b id="36" Z="36" B="30" E="31"/>
+<b id="37" Z="37" B="31" E="32" Order="2"/>
+<b id="38" Z="38" B="32" E="33"/>
+<b id="39" Z="39" B="33" E="34" Order="2"/>
+<b id="40" Z="40" B="34" E="35"/>
+<b id="41" Z="41" B="35" E="30" Order="2"/>
+</fragment>
+<t id="42" p="385.10 149.20" Z="42" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Benzene ring query</s></t>
+<t id="43" p="385.10 163.20" Z="43" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="6" face="0">finds toluene, phenol and aniline</s></t>
+</page>
+</CDXML>

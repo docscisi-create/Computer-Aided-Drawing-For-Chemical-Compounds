@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch12_Phenol.cdxml"
+ BoundingBox="60.00 80.00 91.60 152.20"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="75.80 89.00" Z="12" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="13" p="72.40 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<n id="14" p="75.80 103.40" Z="14" AS="N"/>
+<n id="15" p="63.33 110.60" Z="15" AS="N"/>
+<n id="16" p="63.33 125.00" Z="16" AS="N"/>
+<n id="17" p="75.80 132.20" Z="17" AS="N"/>
+<n id="18" p="88.27 125.00" Z="18" AS="N"/>
+<n id="19" p="88.27 110.60" Z="19" AS="N"/>
+<b id="20" Z="20" B="12" E="14"/>
+<b id="21" Z="21" B="14" E="15" Order="2"/>
+<b id="22" Z="22" B="15" E="16"/>
+<b id="23" Z="23" B="16" E="17" Order="2"/>
+<b id="24" Z="24" B="17" E="18"/>
+<b id="25" Z="25" B="18" E="19" Order="2"/>
+<b id="26" Z="26" B="19" E="14"/>
+</fragment>
+<t id="27" p="75.80 149.20" Z="27" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Phenol</s></t>
+</page>
+</CDXML>

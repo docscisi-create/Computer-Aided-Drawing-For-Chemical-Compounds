@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch10_Environments.cdxml"
+ BoundingBox="60.00 74.66 561.62 160.57"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 601.62 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="119.80 118.58" Z="12" AS="N"/>
+<n id="13" p="132.27 111.38" Z="13" AS="N"/>
+<n id="14" p="144.74 118.58" Z="14" AS="N"/>
+<n id="15" p="132.27 96.98" Z="15" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="16" p="128.87 100.58" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<b id="17" Z="17" B="12" E="13"/>
+<b id="18" Z="18" B="13" E="14"/>
+<b id="19" Z="19" B="13" E="15" Order="2"/>
+</fragment>
+<t id="20" p="132.27 143.57" Z="20" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Propanone</s></t>
+<t id="21" p="132.27 157.57" Z="21" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">2 environments → 2 </s><s font="3" size="10" color="0" face="64">13</s><s font="3" size="10" color="0" face="0">C signals</s></t>
+<t id="22" p="112.01 126.58" Z="22" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="5" face="1">a</s></t>
+<t id="23" p="152.53 126.58" Z="23" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="5" face="1">a</s></t>
+<t id="24" p="124.22 110.86" Z="24" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="5" face="1">b</s></t>
+<fragment id="25">
+<n id="26" p="292.74 105.38" Z="26" AS="N"/>
+<n id="27" p="305.21 98.18" Z="27" AS="N"/>
+<n id="28" p="317.68 105.38" Z="28" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="29" p="314.28 108.98" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="30" Z="30" B="26" E="27"/>
+<b id="31" Z="31" B="27" E="28"/>
+</fragment>
+<t id="32" p="310.81 143.57" Z="32" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Ethanol</s></t>
+<t id="33" p="310.81 157.57" Z="33" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">2 environments → 2 </s><s font="3" size="10" color="0" face="64">13</s><s font="3" size="10" color="0" face="0">C signals</s></t>
+<t id="34" p="284.95 113.38" Z="34" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="5" face="1">a</s></t>
+<t id="35" p="305.21 92.68" Z="35" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="5" face="1">b</s></t>
+<fragment id="36">
+<n id="37" p="470.30 94.71" Z="37" AS="N"/>
+<n id="38" p="483.91 90.00" Z="38" AS="N"/>
+<n id="39" p="494.79 99.43" Z="39" AS="N"/>
+<n id="40" p="508.40 94.71" Z="40" AS="N"/>
+<n id="41" p="492.07 113.57" Z="41" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="42" p="488.67 117.17" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<b id="43" Z="43" B="37" E="38"/>
+<b id="44" Z="44" B="38" E="39"/>
+<b id="45" Z="45" B="39" E="40"/>
+<b id="46" Z="46" B="39" E="41" Order="2"/>
+</fragment>
+<t id="47" p="489.35 143.57" Z="47" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Butanone</s></t>
+<t id="48" p="489.35 157.57" Z="48" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">4 environments → 4 </s><s font="3" size="10" color="0" face="64">13</s><s font="3" size="10" color="0" face="0">C signals</s></t>
+<t id="49" p="461.80 101.16" Z="49" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="5" face="1">a</s></t>
+<t id="50" p="485.61 84.66" Z="50" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="5" face="1">b</s></t>
+<t id="51" p="503.79 102.93" Z="51" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="5" face="1">c</s></t>
+<t id="52" p="516.90 95.27" Z="52" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="5" face="1">d</s></t>
+</page>
+</CDXML>

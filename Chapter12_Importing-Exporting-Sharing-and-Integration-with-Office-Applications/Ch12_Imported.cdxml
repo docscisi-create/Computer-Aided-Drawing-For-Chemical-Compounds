@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch12_Imported.cdxml"
+ BoundingBox="60.00 80.00 434.60 207.10"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="135.71 116.31" Z="12" AS="N"/>
+<n id="13" p="124.06 107.85" Z="13" AS="N" Element="7" NumHydrogens="0" NeedsClean="yes"><t id="14" p="120.66 111.45" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">N</s></t></n>
+<n id="15" p="124.06 93.45" Z="15" AS="N"/>
+<n id="16" p="110.36 89.00" Z="16" AS="N" Element="7" NumHydrogens="0" NeedsClean="yes"><t id="17" p="106.96 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">N</s></t></n>
+<n id="18" p="101.90 100.65" Z="18" AS="N"/>
+<n id="19" p="110.36 112.30" Z="19" AS="N"/>
+<n id="20" p="104.51 125.45" Z="20" AS="N"/>
+<n id="21" p="112.97 137.10" Z="21" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="22" p="109.57 140.70" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="23" p="90.19 126.96" Z="23" AS="N" Element="7" NumHydrogens="0" NeedsClean="yes"><t id="24" p="86.79 130.56" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">N</s></t></n>
+<n id="25" p="84.33 140.12" Z="25" AS="N"/>
+<n id="26" p="81.72 115.31" Z="26" AS="N"/>
+<n id="27" p="67.40 116.82" Z="27" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="28" p="64.00 120.42" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="29" p="87.58 102.16" Z="29" AS="N" Element="7" NumHydrogens="0" NeedsClean="yes"><t id="30" p="84.18 105.76" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">N</s></t></n>
+<n id="31" p="79.11 90.51" Z="31" AS="N"/>
+<b id="32" Z="32" B="12" E="13"/>
+<b id="33" Z="33" B="13" E="15"/>
+<b id="34" Z="34" B="15" E="16" Order="2"/>
+<b id="35" Z="35" B="16" E="18"/>
+<b id="36" Z="36" B="18" E="19" Order="2"/>
+<b id="37" Z="37" B="19" E="20"/>
+<b id="38" Z="38" B="20" E="21" Order="2"/>
+<b id="39" Z="39" B="20" E="23"/>
+<b id="40" Z="40" B="23" E="25"/>
+<b id="41" Z="41" B="23" E="26"/>
+<b id="42" Z="42" B="26" E="27" Order="2"/>
+<b id="43" Z="43" B="26" E="29"/>
+<b id="44" Z="44" B="29" E="31"/>
+<b id="45" Z="45" B="19" E="13"/>
+<b id="46" Z="46" B="29" E="18"/>
+</fragment>
+<t id="47" p="99.35 160.10" Z="47" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Caffeine</s></t>
+<t id="48" p="99.35 174.10" Z="48" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">8</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s><s font="3" size="10" color="0" face="0">N</s><s font="3" size="10" color="0" face="32">4</s><s font="3" size="10" color="0" face="0">O</s><s font="3" size="10" color="0" face="32">2</s></t>
+<t id="49" p="60.00 204.10" Z="49" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Opened from Ch12_Teacher_File.mol, checked, then saved as ChemDraw XML.</s></t>
+</page>
+</CDXML>

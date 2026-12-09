@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch07_Nicknames.cdxml"
+ BoundingBox="60.00 80.00 504.70 196.20"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 544.70 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="77.83 110.60" Z="12" AS="N"/>
+<n id="13" p="77.83 125.00" Z="13" AS="N"/>
+<n id="14" p="90.30 132.20" Z="14" AS="N"/>
+<n id="15" p="102.77 125.00" Z="15" AS="N"/>
+<n id="16" p="102.77 110.60" Z="16" AS="N"/>
+<n id="17" p="90.30 103.40" Z="17" AS="N"/>
+<n id="18" p="90.30 89.00" Z="18" AS="N" NodeType="Nickname" NeedsClean="yes"><fragment id="19"><n id="20" p="90.30 89.00" Z="20"/><n id="21" p="102.77 81.80" Z="21"/><n id="22" p="102.77 67.40" Z="22"/><n id="23" p="90.30 60.20" Z="23"/><n id="24" p="77.83 67.40" Z="24"/><n id="25" p="77.83 81.80" Z="25"/><n id="26" p="90.30 103.40" Z="26" NodeType="ExternalConnectionPoint"/><b id="27" Z="27" B="20" E="21" Order="2"/><b id="28" Z="28" B="21" E="22"/><b id="29" Z="29" B="22" E="23" Order="2"/><b id="30" Z="30" B="23" E="24"/><b id="31" Z="31" B="24" E="25" Order="2"/><b id="32" Z="32" B="25" E="20"/><b id="33" Z="33" B="26" E="20"/></fragment><t id="34" p="86.90 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Ph</s></t></n>
+<b id="35" Z="35" B="12" E="13"/>
+<b id="36" Z="36" B="13" E="14" Order="2"/>
+<b id="37" Z="37" B="14" E="15"/>
+<b id="38" Z="38" B="15" E="16" Order="2"/>
+<b id="39" Z="39" B="16" E="17"/>
+<b id="40" Z="40" B="17" E="18"/>
+<b id="41" Z="41" B="17" E="12" Order="2"/>
+</fragment>
+<t id="42" p="90.30 149.20" Z="42" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Biphenyl (Ph)</s></t>
+<t id="43" p="90.30 163.20" Z="43" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">12</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s></t>
+<fragment id="44">
+<n id="45" p="197.25 89.00" Z="45" AS="N" NodeType="Nickname" NeedsClean="yes"><fragment id="46"><n id="47" p="209.72 81.80" Z="47"/><n id="48" p="197.25 89.00" Z="48"/><n id="49" p="197.25 103.40" Z="49" NodeType="ExternalConnectionPoint"/><b id="50" Z="50" B="47" E="48"/><b id="51" Z="51" B="49" E="48"/></fragment><t id="52" p="193.85 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Et</s></t></n>
+<n id="53" p="197.25 103.40" Z="53" AS="N"/>
+<n id="54" p="184.78 110.60" Z="54" AS="N"/>
+<n id="55" p="184.78 125.00" Z="55" AS="N"/>
+<n id="56" p="197.25 132.20" Z="56" AS="N"/>
+<n id="57" p="209.72 125.00" Z="57" AS="N"/>
+<n id="58" p="209.72 110.60" Z="58" AS="N"/>
+<b id="59" Z="59" B="45" E="53"/>
+<b id="60" Z="60" B="53" E="54" Order="2"/>
+<b id="61" Z="61" B="54" E="55"/>
+<b id="62" Z="62" B="55" E="56" Order="2"/>
+<b id="63" Z="63" B="56" E="57"/>
+<b id="64" Z="64" B="57" E="58" Order="2"/>
+<b id="65" Z="65" B="58" E="53"/>
+</fragment>
+<t id="66" p="197.25 149.20" Z="66" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Ethylbenzene (Et)</s></t>
+<t id="67" p="197.25 163.20" Z="67" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">8</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s></t>
+<fragment id="68">
+<n id="69" p="325.44 89.00" Z="69" AS="N" NodeType="Nickname" NeedsClean="yes"><fragment id="70"><n id="71" p="337.91 81.80" Z="71"/><n id="72" p="325.44 89.00" Z="72" Element="8" NumHydrogens="0"/><n id="73" p="325.44 103.40" Z="73" NodeType="ExternalConnectionPoint"/><b id="74" Z="74" B="71" E="72"/><b id="75" Z="75" B="73" E="72"/></fragment><t id="76" p="322.04 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OMe</s></t></n>
+<n id="77" p="325.44 103.40" Z="77" AS="N"/>
+<n id="78" p="312.96 110.60" Z="78" AS="N"/>
+<n id="79" p="312.96 125.00" Z="79" AS="N"/>
+<n id="80" p="325.44 132.20" Z="80" AS="N"/>
+<n id="81" p="337.91 125.00" Z="81" AS="N"/>
+<n id="82" p="337.91 110.60" Z="82" AS="N"/>
+<b id="83" Z="83" B="69" E="77"/>
+<b id="84" Z="84" B="77" E="78" Order="2"/>
+<b id="85" Z="85" B="78" E="79"/>
+<b id="86" Z="86" B="79" E="80" Order="2"/>
+<b id="87" Z="87" B="80" E="81"/>
+<b id="88" Z="88" B="81" E="82" Order="2"/>
+<b id="89" Z="89" B="82" E="77"/>
+</fragment>
+<t id="90" p="328.30 149.20" Z="90" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Methoxybenzene (OMe)</s></t>
+<t id="91" p="328.30 163.20" Z="91" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">7</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">8</s><s font="3" size="10" color="0" face="0">O</s></t>
+<fragment id="92">
+<n id="93" p="460.70 89.00" Z="93" AS="N" NodeType="Nickname" NeedsClean="yes"><fragment id="94"><n id="95" p="473.17 81.80" Z="95"/><n id="96" p="460.70 89.00" Z="96"/><n id="97" p="448.23 81.80" Z="97" Element="8" NumHydrogens="0"/><n id="98" p="460.70 103.40" Z="98" NodeType="ExternalConnectionPoint"/><b id="99" Z="99" B="95" E="96"/><b id="100" Z="100" B="96" E="97" Order="2"/><b id="101" Z="101" B="98" E="96"/></fragment><t id="102" p="457.30 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Ac</s></t></n>
+<n id="103" p="460.70 103.40" Z="103" AS="N"/>
+<n id="104" p="448.23 110.60" Z="104" AS="N"/>
+<n id="105" p="448.23 125.00" Z="105" AS="N"/>
+<n id="106" p="460.70 132.20" Z="106" AS="N"/>
+<n id="107" p="473.17 125.00" Z="107" AS="N"/>
+<n id="108" p="473.17 110.60" Z="108" AS="N"/>
+<b id="109" Z="109" B="93" E="103"/>
+<b id="110" Z="110" B="103" E="104" Order="2"/>
+<b id="111" Z="111" B="104" E="105"/>
+<b id="112" Z="112" B="105" E="106" Order="2"/>
+<b id="113" Z="113" B="106" E="107"/>
+<b id="114" Z="114" B="107" E="108" Order="2"/>
+<b id="115" Z="115" B="108" E="103"/>
+</fragment>
+<t id="116" p="460.70 149.20" Z="116" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Acetophenone (Ac)</s></t>
+<t id="117" p="460.70 163.20" Z="117" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">8</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">8</s><s font="3" size="10" color="0" face="0">O</s></t>
+<t id="118" p="60.00 193.20" Z="118" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Each nickname is a real group: the formula already counts all its atoms.</s></t>
+</page>
+</CDXML>
