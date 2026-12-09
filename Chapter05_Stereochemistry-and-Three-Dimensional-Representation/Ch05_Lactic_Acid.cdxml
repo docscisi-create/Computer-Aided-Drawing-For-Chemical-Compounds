@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch05_Lactic_Acid.cdxml"
+ BoundingBox="60.00 80.00 491.70 199.46"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="113.23 83.00" Z="12" AS="N"/>
+<n id="13" p="117.94 96.61" Z="13" AS="N"/>
+<n id="14" p="131.55 91.89" Z="14" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="15" p="128.15 95.49" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<n id="16" p="122.66 110.21" Z="16" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="17" p="119.26 113.81" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">H</s></t></n>
+<n id="18" p="104.34 101.32" Z="18" AS="N"/>
+<n id="19" p="93.45 91.89" Z="19" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="20" p="90.05 95.49" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="21" p="101.61 115.46" Z="21" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="22" p="91.41 119.06" LabelJustification="Right" LabelAlignment="Right"><s font="3" size="10" color="0" face="0">HO</s></t></n>
+<b id="23" Z="23" B="12" E="13"/>
+<b id="24" Z="24" B="13" E="14" Display="WedgeBegin"/>
+<b id="25" Z="25" B="13" E="16" Display="WedgedHashBegin"/>
+<b id="26" Z="26" B="13" E="18"/>
+<b id="27" Z="27" B="18" E="19" Order="2"/>
+<b id="28" Z="28" B="18" E="21"/>
+</fragment>
+<t id="29" p="115.90 138.46" Z="29" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Lactic acid – drawing 1</s></t>
+<t id="30" p="115.90 152.46" Z="30" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">3</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">6</s><s font="3" size="10" color="0" face="0">O</s><s font="3" size="10" color="0" face="32">3</s></t>
+<t id="31" p="115.90 166.46" Z="31" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">OH on the solid wedge</s></t>
+<fragment id="32">
+<n id="33" p="259.03 83.00" Z="33" AS="N"/>
+<n id="34" p="263.74 96.61" Z="34" AS="N"/>
+<n id="35" p="277.35 91.89" Z="35" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="36" p="273.95 95.49" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<n id="37" p="268.46 110.21" Z="37" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="38" p="265.06 113.81" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">H</s></t></n>
+<n id="39" p="250.14 101.32" Z="39" AS="N"/>
+<n id="40" p="239.25 91.89" Z="40" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="41" p="235.85 95.49" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="42" p="247.41 115.46" Z="42" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="43" p="237.21 119.06" LabelJustification="Right" LabelAlignment="Right"><s font="3" size="10" color="0" face="0">HO</s></t></n>
+<b id="44" Z="44" B="33" E="34"/>
+<b id="45" Z="45" B="34" E="35" Display="WedgedHashBegin"/>
+<b id="46" Z="46" B="34" E="37" Display="WedgeBegin"/>
+<b id="47" Z="47" B="34" E="39"/>
+<b id="48" Z="48" B="39" E="40" Order="2"/>
+<b id="49" Z="49" B="39" E="42"/>
+</fragment>
+<t id="50" p="261.70 138.46" Z="50" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Lactic acid – drawing 2</s></t>
+<t id="51" p="261.70 152.46" Z="51" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">3</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">6</s><s font="3" size="10" color="0" face="0">O</s><s font="3" size="10" color="0" face="32">3</s></t>
+<t id="52" p="261.70 166.46" Z="52" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">wedges exchanged</s></t>
+<t id="53" p="60.00 196.46" Z="53" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">The two drawings are opposite configurations. No R or S label is added here (Section 5.2).</s></t>
+</page>
+</CDXML>

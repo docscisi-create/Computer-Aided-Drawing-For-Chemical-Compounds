@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch05_RS.cdxml"
+ BoundingBox="60.00 75.00 416.30 195.21"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="71.15 108.32" Z="12" AS="N"/>
+<n id="13" p="82.04 98.89" Z="13" AS="N"/>
+<n id="14" p="95.64 103.61" Z="14" AS="N"/>
+<n id="15" p="100.36 90.00" Z="15" AS="N"/>
+<n id="16" p="109.25 108.32" Z="16" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="17" p="105.85 111.92" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<n id="18" p="90.93 117.21" Z="18" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="19" p="87.53 120.81" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">H</s></t></n>
+<b id="20" Z="20" B="12" E="13"/>
+<b id="21" Z="21" B="13" E="14"/>
+<b id="22" Z="22" B="14" E="15"/>
+<b id="23" Z="23" B="14" E="16" Display="WedgeBegin"/>
+<b id="24" Z="24" B="14" E="18" Display="WedgedHashBegin"/>
+</fragment>
+<t id="25" p="95.80 147.21" Z="25" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">(R)-Butan-2-ol</s></t>
+<t id="26" p="92.02 93.58" Z="26" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="9" color="5" face="0">(R)</s></t>
+<t id="27" p="121.53 116.08" Z="27" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="4" face="1">1</s></t>
+<t id="28" p="80.34 93.56" Z="28" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="4" face="1">2</s></t>
+<t id="29" p="103.30 85.00" Z="29" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="4" face="1">3</s></t>
+<t id="30" p="86.67 133.00" Z="30" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="4" face="1">4</s></t>
+<t id="31" p="60.00 177.21" Z="31" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Priorities: OH (1) &gt; C</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">5</s><s font="3" size="10" color="0" face="0"> (2) &gt; CH</s><s font="3" size="10" color="0" face="32">3</s><s font="3" size="10" color="0" face="0"> (3) &gt; H (4).</s></t>
+<t id="32" p="60.00 192.21" Z="32" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">H points away (hashed wedge); 1 → 2 → 3 runs clockwise, so the centre is R.</s></t>
+</page>
+</CDXML>

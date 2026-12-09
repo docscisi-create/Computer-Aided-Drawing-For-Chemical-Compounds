@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch05_Program_Check.cdxml"
+ BoundingBox="60.00 80.00 504.60 287.78"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 544.60 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="113.23 83.00" Z="12" AS="N"/>
+<n id="13" p="117.94 96.61" Z="13" AS="N"/>
+<n id="14" p="131.55 91.89" Z="14" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="15" p="128.15 95.49" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<n id="16" p="122.66 110.21" Z="16" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="17" p="119.26 113.81" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">H</s></t></n>
+<n id="18" p="104.34 101.32" Z="18" AS="N"/>
+<n id="19" p="93.45 91.89" Z="19" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="20" p="90.05 95.49" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="21" p="101.61 115.46" Z="21" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="22" p="91.41 119.06" LabelJustification="Right" LabelAlignment="Right"><s font="3" size="10" color="0" face="0">HO</s></t></n>
+<b id="23" Z="23" B="12" E="13"/>
+<b id="24" Z="24" B="13" E="14" Display="WedgeBegin"/>
+<b id="25" Z="25" B="13" E="16" Display="WedgedHashBegin"/>
+<b id="26" Z="26" B="13" E="18"/>
+<b id="27" Z="27" B="18" E="19" Order="2"/>
+<b id="28" Z="28" B="18" E="21"/>
+</fragment>
+<t id="29" p="115.90 138.46" Z="29" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Lactic acid – drawing 1</s></t>
+<t id="30" p="114.32 113.63" Z="30" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="9" color="5" face="0">(R)</s></t>
+<fragment id="31">
+<n id="32" p="259.03 83.00" Z="32" AS="N"/>
+<n id="33" p="263.74 96.61" Z="33" AS="N"/>
+<n id="34" p="277.35 91.89" Z="34" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="35" p="273.95 95.49" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<n id="36" p="268.46 110.21" Z="36" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="37" p="265.06 113.81" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">H</s></t></n>
+<n id="38" p="250.14 101.32" Z="38" AS="N"/>
+<n id="39" p="239.25 91.89" Z="39" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="40" p="235.85 95.49" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="41" p="247.41 115.46" Z="41" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="42" p="237.21 119.06" LabelJustification="Right" LabelAlignment="Right"><s font="3" size="10" color="0" face="0">HO</s></t></n>
+<b id="43" Z="43" B="32" E="33"/>
+<b id="44" Z="44" B="33" E="34" Display="WedgedHashBegin"/>
+<b id="45" Z="45" B="33" E="36" Display="WedgeBegin"/>
+<b id="46" Z="46" B="33" E="38"/>
+<b id="47" Z="47" B="38" E="39" Order="2"/>
+<b id="48" Z="48" B="38" E="41"/>
+</fragment>
+<t id="49" p="261.70 138.46" Z="49" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Lactic acid – drawing 2</s></t>
+<t id="50" p="260.12 113.63" Z="50" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="9" color="5" face="0">(S)</s></t>
+<fragment id="51">
+<n id="52" p="430.77 83.00" Z="52" AS="N"/>
+<n id="53" p="426.06 96.61" Z="53" AS="N"/>
+<n id="54" p="412.45 91.89" Z="54" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="55" p="402.25 95.49" LabelJustification="Right" LabelAlignment="Right"><s font="3" size="10" color="0" face="0">HO</s></t></n>
+<n id="56" p="421.34 110.21" Z="56" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="57" p="417.94 113.81" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">H</s></t></n>
+<n id="58" p="439.66 101.32" Z="58" AS="N"/>
+<n id="59" p="450.55 91.89" Z="59" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="60" p="447.15 95.49" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="61" p="442.39 115.46" Z="61" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="62" p="438.99 119.06" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="63" Z="63" B="52" E="53"/>
+<b id="64" Z="64" B="53" E="54" Display="WedgeBegin"/>
+<b id="65" Z="65" B="53" E="56" Display="WedgedHashBegin"/>
+<b id="66" Z="66" B="53" E="58"/>
+<b id="67" Z="67" B="58" E="59" Order="2"/>
+<b id="68" Z="68" B="58" E="61"/>
+</fragment>
+<t id="69" p="428.10 138.46" Z="69" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Drawing 1 after Flip Horizontal</s></t>
+<t id="70" p="429.68 113.63" Z="70" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="9" color="5" face="0">(S)</s></t>
+<fragment id="71">
+<n id="72" p="115.73 209.38" Z="72" AS="N"/>
+<n id="73" p="128.69 214.42" Z="73" AS="N"/>
+<n id="74" p="118.61 223.78" Z="74" AS="N"/>
+<n id="75" p="143.09 212.26" Z="75" AS="N"/>
+<n id="76" p="153.17 202.90" Z="76" AS="N"/>
+<n id="77" p="140.21 197.86" Z="77" AS="N"/>
+<n id="78" p="140.21 183.46" Z="78" AS="N" Element="17" NumHydrogens="0" NeedsClean="yes"><t id="79" p="135.41 187.06" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Cl</s></t></n>
+<n id="80" p="125.81 200.02" Z="80" AS="N"/>
+<b id="81" Z="81" B="72" E="73"/>
+<b id="82" Z="82" B="73" E="74"/>
+<b id="83" Z="83" B="73" E="75"/>
+<b id="84" Z="84" B="75" E="76"/>
+<b id="85" Z="85" B="76" E="77"/>
+<b id="86" Z="86" B="77" E="78"/>
+<b id="87" Z="87" B="77" E="80"/>
+<b id="88" Z="88" B="80" E="72"/>
+</fragment>
+<t id="89" p="134.45 240.78" Z="89" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Chair: Cl axial, CH</s><s font="3" size="10" color="0" face="32">3</s><s font="3" size="10" color="0" face="0"> equatorial</s></t>
+<t id="90" p="134.45 254.78" Z="90" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">1-chloro-4-methylcyclohexane</s></t>
+<t id="91" p="60.00 284.78" Z="91" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">The mirror image (Flip Horizontal) of the R drawing is the S enantiomer.</s></t>
+</page>
+</CDXML>

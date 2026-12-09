@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch05_Centres.cdxml"
+ BoundingBox="60.00 87.00 486.56 164.21"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="94.94 120.41" Z="12" AS="N"/>
+<n id="13" p="107.41 113.21" Z="13" AS="N"/>
+<n id="14" p="119.88 120.41" Z="14" AS="N"/>
+<n id="15" p="107.41 98.81" Z="15" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="16" p="104.01 102.41" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="17" Z="17" B="12" E="13"/>
+<b id="18" Z="18" B="13" E="14"/>
+<b id="19" Z="19" B="13" E="15"/>
+</fragment>
+<t id="20" p="107.41 147.21" Z="20" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Propan-2-ol</s></t>
+<t id="21" p="107.41 161.21" Z="21" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">no centre (two CH</s><s font="3" size="10" color="0" face="32">3</s><s font="3" size="10" color="0" face="0">)</s></t>
+<fragment id="22">
+<n id="23" p="191.82 108.32" Z="23" AS="N"/>
+<n id="24" p="202.71 98.89" Z="24" AS="N"/>
+<n id="25" p="216.31 103.61" Z="25" AS="N"/>
+<n id="26" p="221.03 90.00" Z="26" AS="N"/>
+<n id="27" p="229.92 108.32" Z="27" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="28" p="226.52 111.92" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<n id="29" p="211.60 117.21" Z="29" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="30" p="208.20 120.81" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">H</s></t></n>
+<b id="31" Z="31" B="23" E="24"/>
+<b id="32" Z="32" B="24" E="25"/>
+<b id="33" Z="33" B="25" E="26"/>
+<b id="34" Z="34" B="25" E="27" Display="WedgeBegin"/>
+<b id="35" Z="35" B="25" E="29" Display="WedgedHashBegin"/>
+</fragment>
+<t id="36" p="216.47 147.21" Z="36" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Butan-2-ol</s></t>
+<t id="37" p="216.47 161.21" Z="37" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">one centre</s></t>
+<graphic id="38" Z="38" BoundingBox="224.23 103.61 216.31 103.61" GraphicType="Oval" OvalType="Circle" Center3D="216.31 103.61 0" MajorAxisEnd3D="224.23 103.61 0" MinorAxisEnd3D="216.31 111.53 0" color="4"/>
+<fragment id="39">
+<n id="40" p="294.02 108.32" Z="40" AS="N"/>
+<n id="41" p="304.90 98.89" Z="41" AS="N"/>
+<n id="42" p="318.51 103.61" Z="42" AS="N"/>
+<n id="43" p="323.23 90.00" Z="43" AS="N"/>
+<n id="44" p="332.12 108.32" Z="44" AS="N" Element="17" NumHydrogens="0" NeedsClean="yes"><t id="45" p="327.32 111.92" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Cl</s></t></n>
+<n id="46" p="313.80 117.21" Z="46" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="47" p="310.40 120.81" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">H</s></t></n>
+<b id="48" Z="48" B="40" E="41"/>
+<b id="49" Z="49" B="41" E="42"/>
+<b id="50" Z="50" B="42" E="43"/>
+<b id="51" Z="51" B="42" E="44" Display="WedgeBegin"/>
+<b id="52" Z="52" B="42" E="46" Display="WedgedHashBegin"/>
+</fragment>
+<t id="53" p="315.97 147.21" Z="53" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">2-Chlorobutane</s></t>
+<t id="54" p="315.97 161.21" Z="54" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">one centre</s></t>
+<graphic id="55" Z="55" BoundingBox="326.43 103.61 318.51 103.61" GraphicType="Oval" OvalType="Circle" Center3D="318.51 103.61 0" MajorAxisEnd3D="326.43 103.61 0" MinorAxisEnd3D="318.51 111.53 0" color="4"/>
+<fragment id="56">
+<n id="57" p="415.59 119.08" Z="57" AS="N"/>
+<n id="58" p="422.79 106.61" Z="58" AS="N"/>
+<n id="59" p="437.19 106.61" Z="59" AS="N"/>
+<n id="60" p="444.39 94.14" Z="60" AS="N"/>
+<n id="61" p="444.39 119.08" Z="61" AS="N"/>
+<n id="62" p="458.79 119.08" Z="62" AS="N"/>
+<b id="63" Z="63" B="57" E="58"/>
+<b id="64" Z="64" B="58" E="59"/>
+<b id="65" Z="65" B="59" E="60"/>
+<b id="66" Z="66" B="59" E="61"/>
+<b id="67" Z="67" B="61" E="62"/>
+</fragment>
+<t id="68" p="437.19 147.21" Z="68" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">3-Methylpentane</s></t>
+<t id="69" p="437.19 161.21" Z="69" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">no centre (two C</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">5</s><s font="3" size="10" color="0" face="0">)</s></t>
+</page>
+</CDXML>
