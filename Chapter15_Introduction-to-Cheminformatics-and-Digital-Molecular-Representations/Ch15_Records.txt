@@ -1,0 +1,27 @@
+# Ch15_Records.txt – teaching records made with Edit > Copy As (Section 15.5)
+# Fields: name | molecular formula | SMILES | InChI | source
+
+Name:     Ethanol
+Formula:  C2H6O
+SMILES:   CCO
+InChI:    InChI=1S/C2H6O/c1-2-3/h3H,2H2,1H3
+InChIKey: LFQSCWFLJHTTHZ-UHFFFAOYSA-N
+Source:   manually drawn course example
+
+Name:     Dimethyl ether
+Formula:  C2H6O
+SMILES:   COC
+InChI:    InChI=1S/C2H6O/c1-3-2/h1-2H3
+Source:   manually drawn course example
+
+Name:     Ethanoic acid
+Formula:  C2H4O2
+SMILES:   CC(=O)O
+InChI:    InChI=1S/C2H4O2/c1-2(3)4/h1H3,(H,3,4)
+Source:   manually drawn course example
+
+Name:     Benzene
+Formula:  C6H6
+SMILES:   c1ccccc1
+InChI:    InChI=1S/C6H6/c1-2-4-6-5-3-1/h1-6H
+Source:   manually drawn course example

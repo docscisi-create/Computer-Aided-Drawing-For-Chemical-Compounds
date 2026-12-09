@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch14_Applications.cdxml"
+ BoundingBox="60.00 80.00 656.47 284.47"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 696.47 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="133.30 94.78" Z="12" AS="N"/>
+<n id="13" p="146.91 90.07" Z="13" AS="N"/>
+<n id="14" p="157.79 99.50" Z="14" AS="N"/>
+<n id="15" p="171.40 94.78" Z="15" AS="N"/>
+<n id="16" p="155.07 113.64" Z="16" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="17" p="144.87 117.24" LabelJustification="Right" LabelAlignment="Right"><s font="3" size="10" color="0" face="0">HO</s></t></n>
+<b id="18" Z="18" B="12" E="13"/>
+<b id="19" Z="19" B="13" E="14"/>
+<b id="20" Z="20" B="14" E="15"/>
+<b id="21" Z="21" B="14" E="16"/>
+</fragment>
+<t id="22" p="152.35 143.71" Z="22" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Butan-2-ol</s></t>
+<t id="23" p="152.35 157.71" Z="23" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">4</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s><s font="3" size="10" color="0" face="0">O</s></t>
+<t id="24" p="152.35 171.71" Z="24" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">organic: name checked by the program</s></t>
+<fragment id="25">
+<n id="26" p="288.85 104.85" Z="26" AS="N" Element="11" NumHydrogens="0" NeedsClean="yes" Charge="1"><t id="27" p="282.70 108.45" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Na</s><s font="3" size="10" color="0" face="64">+</s></t></n>
+</fragment>
+<fragment id="28">
+<n id="29" p="445.93 104.85" Z="29" AS="N" Element="17" NumHydrogens="0" NeedsClean="yes" Charge="-1"><t id="30" p="441.12 108.45" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Cl</s><s font="3" size="10" color="0" face="64">−</s></t></n>
+</fragment>
+<t id="31" p="447.85 143.71" Z="31" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Ions in sodium chloride: charges on the atoms</s></t>
+<fragment id="32">
+<n id="33" p="610.97 107.85" Z="33" AS="N" Element="7" NumHydrogens="2" NeedsClean="yes"><t id="34" p="596.85 111.45" LabelJustification="Right" LabelAlignment="Right"><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">N</s></t></n>
+<n id="35" p="624.58 112.57" Z="35" AS="N"/>
+<n id="36" p="627.30 126.71" Z="36" AS="N"/>
+<n id="37" p="635.46 103.14" Z="37" AS="N"/>
+<n id="38" p="649.07 107.85" Z="38" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="39" p="645.67 111.45" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="40" p="632.74 89.00" Z="40" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="41" p="622.54 92.60" LabelJustification="Right" LabelAlignment="Right"><s font="3" size="10" color="0" face="0">HO</s></t></n>
+<b id="42" Z="42" B="33" E="35"/>
+<b id="43" Z="43" B="35" E="36" Display="WedgedHashBegin"/>
+<b id="44" Z="44" B="35" E="37"/>
+<b id="45" Z="45" B="37" E="38" Order="2"/>
+<b id="46" Z="46" B="37" E="40"/>
+</fragment>
+<t id="47" p="624.66 143.71" Z="47" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">L-Alanine</s></t>
+<t id="48" p="624.66 157.71" Z="48" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">3</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">7</s><s font="3" size="10" color="0" face="0">NO</s><s font="3" size="10" color="0" face="32">2</s></t>
+<t id="49" p="624.66 171.71" Z="49" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">amino acid</s></t>
+<fragment id="50">
+<n id="51" p="110.56 237.59" Z="51" AS="N" Element="7" NumHydrogens="3" NeedsClean="yes"><t id="52" p="107.16 241.19" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">NH</s><s font="3" size="10" color="0" face="32">3</s></t></n>
+<n id="53" p="89.68 237.59" Z="53" AS="N" Element="78" NumHydrogens="0" NeedsClean="yes"><t id="54" p="83.53 241.19" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Pt</s></t></n>
+<n id="55" p="68.80 237.59" Z="55" AS="N" Element="17" NumHydrogens="0" NeedsClean="yes"><t id="56" p="64.00 241.19" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Cl</s></t></n>
+<n id="57" p="89.68 216.71" Z="57" AS="N" Element="17" NumHydrogens="0" NeedsClean="yes"><t id="58" p="84.88 220.31" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Cl</s></t></n>
+<n id="59" p="89.68 258.47" Z="59" AS="N" Element="7" NumHydrogens="3" NeedsClean="yes"><t id="60" p="86.28 262.07" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">NH</s><s font="3" size="10" color="0" face="32">3</s></t></n>
+<b id="61" Z="61" B="51" E="53"/>
+<b id="62" Z="62" B="53" E="55"/>
+<b id="63" Z="63" B="53" E="57"/>
+<b id="64" Z="64" B="59" E="53"/>
+</fragment>
+<t id="65" p="94.34 281.47" Z="65" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">cis</s></t>
+<fragment id="66">
+<n id="67" p="192.36 216.71" Z="67" AS="N" Element="7" NumHydrogens="3" NeedsClean="yes"><t id="68" p="188.96 220.31" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">NH</s><s font="3" size="10" color="0" face="32">3</s></t></n>
+<n id="69" p="192.36 237.59" Z="69" AS="N" Element="78" NumHydrogens="0" NeedsClean="yes"><t id="70" p="186.21 241.19" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Pt</s></t></n>
+<n id="71" p="171.48 237.59" Z="71" AS="N" Element="17" NumHydrogens="0" NeedsClean="yes"><t id="72" p="166.68 241.19" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Cl</s></t></n>
+<n id="73" p="213.24 237.59" Z="73" AS="N" Element="17" NumHydrogens="0" NeedsClean="yes"><t id="74" p="208.44 241.19" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Cl</s></t></n>
+<n id="75" p="192.36 258.47" Z="75" AS="N" Element="7" NumHydrogens="3" NeedsClean="yes"><t id="76" p="188.96 262.07" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">NH</s><s font="3" size="10" color="0" face="32">3</s></t></n>
+<b id="77" Z="77" B="67" E="69"/>
+<b id="78" Z="78" B="69" E="71"/>
+<b id="79" Z="79" B="69" E="73"/>
+<b id="80" Z="80" B="75" E="69"/>
+</fragment>
+<t id="81" p="192.36 281.47" Z="81" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">trans</s></t>
+</page>
+</CDXML>

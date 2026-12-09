@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch14_Pt_Isomers.cdxml"
+ BoundingBox="60.00 80.00 561.90 215.76"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 601.90 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="115.10 109.88" Z="12" AS="N" Element="7" NumHydrogens="3" NeedsClean="yes"><t id="13" p="111.70 113.48" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">NH</s><s font="3" size="10" color="0" face="32">3</s></t></n>
+<n id="14" p="94.22 109.88" Z="14" AS="N" Element="78" NumHydrogens="0" NeedsClean="yes"><t id="15" p="88.07 113.48" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Pt</s></t></n>
+<n id="16" p="73.34 109.88" Z="16" AS="N" Element="17" NumHydrogens="0" NeedsClean="yes"><t id="17" p="68.54 113.48" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Cl</s></t></n>
+<n id="18" p="94.22 89.00" Z="18" AS="N" Element="17" NumHydrogens="0" NeedsClean="yes"><t id="19" p="89.42 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Cl</s></t></n>
+<n id="20" p="94.22 130.76" Z="20" AS="N" Element="7" NumHydrogens="3" NeedsClean="yes"><t id="21" p="90.82 134.36" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">NH</s><s font="3" size="10" color="0" face="32">3</s></t></n>
+<b id="22" Z="22" B="12" E="14"/>
+<b id="23" Z="23" B="14" E="16"/>
+<b id="24" Z="24" B="14" E="18"/>
+<b id="25" Z="25" B="20" E="14"/>
+</fragment>
+<t id="26" p="98.88 153.76" Z="26" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">cis-[PtCl</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">(NH</s><s font="3" size="10" color="0" face="32">3</s><s font="3" size="10" color="0" face="0">)</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">]</s></t>
+<t id="27" p="98.88 167.76" Z="27" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Cl next to Cl</s></t>
+<fragment id="28">
+<n id="29" p="217.49 89.00" Z="29" AS="N" Element="7" NumHydrogens="3" NeedsClean="yes"><t id="30" p="214.09 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">NH</s><s font="3" size="10" color="0" face="32">3</s></t></n>
+<n id="31" p="217.49 109.88" Z="31" AS="N" Element="78" NumHydrogens="0" NeedsClean="yes"><t id="32" p="211.34 113.48" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Pt</s></t></n>
+<n id="33" p="196.61 109.88" Z="33" AS="N" Element="17" NumHydrogens="0" NeedsClean="yes"><t id="34" p="191.81 113.48" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Cl</s></t></n>
+<n id="35" p="238.37 109.88" Z="35" AS="N" Element="17" NumHydrogens="0" NeedsClean="yes"><t id="36" p="233.57 113.48" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">Cl</s></t></n>
+<n id="37" p="217.49 130.76" Z="37" AS="N" Element="7" NumHydrogens="3" NeedsClean="yes"><t id="38" p="214.09 134.36" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">NH</s><s font="3" size="10" color="0" face="32">3</s></t></n>
+<b id="39" Z="39" B="29" E="31"/>
+<b id="40" Z="40" B="31" E="33"/>
+<b id="41" Z="41" B="31" E="35"/>
+<b id="42" Z="42" B="37" E="31"/>
+</fragment>
+<t id="43" p="217.49 153.76" Z="43" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">trans-[PtCl</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">(NH</s><s font="3" size="10" color="0" face="32">3</s><s font="3" size="10" color="0" face="0">)</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">]</s></t>
+<t id="44" p="217.49 167.76" Z="44" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Cl opposite Cl</s></t>
+<t id="45" p="60.00 197.76" Z="45" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">ChemDraw may warn about the platinum valence: think about the warning, do not change the chemistry.</s></t>
+<t id="46" p="60.00 212.76" Z="46" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">A square-planar drawing shows where the ligands are; it is not a full 3D model.</s></t>
+</page>
+</CDXML>

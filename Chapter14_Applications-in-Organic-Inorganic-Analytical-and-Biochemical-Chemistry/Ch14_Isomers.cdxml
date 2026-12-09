@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch14_Isomers.cdxml"
+ BoundingBox="60.00 87.00 315.10 204.57"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="63.00 105.38" Z="12" AS="N"/>
+<n id="13" p="75.47 98.18" Z="13" AS="N"/>
+<n id="14" p="87.94 105.38" Z="14" AS="N"/>
+<n id="15" p="100.41 98.18" Z="15" AS="N"/>
+<n id="16" p="112.88 105.38" Z="16" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="17" p="109.48 108.98" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="18" Z="18" B="12" E="13"/>
+<b id="19" Z="19" B="13" E="14"/>
+<b id="20" Z="20" B="14" E="15"/>
+<b id="21" Z="21" B="15" E="16"/>
+</fragment>
+<t id="22" p="93.54 143.57" Z="22" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">butan-1-ol</s></t>
+<t id="23" p="93.54 157.57" Z="23" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">4</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s><s font="3" size="10" color="0" face="0">O</s></t>
+<fragment id="24">
+<n id="25" p="188.83 94.71" Z="25" AS="N"/>
+<n id="26" p="202.44 90.00" Z="26" AS="N"/>
+<n id="27" p="213.33 99.43" Z="27" AS="N"/>
+<n id="28" p="226.93 94.71" Z="28" AS="N"/>
+<n id="29" p="210.60 113.57" Z="29" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="30" p="200.40 117.17" LabelJustification="Right" LabelAlignment="Right"><s font="3" size="10" color="0" face="0">HO</s></t></n>
+<b id="31" Z="31" B="25" E="26"/>
+<b id="32" Z="32" B="26" E="27"/>
+<b id="33" Z="33" B="27" E="28"/>
+<b id="34" Z="34" B="27" E="29"/>
+</fragment>
+<t id="35" p="207.88 143.57" Z="35" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">butan-2-ol</s></t>
+<t id="36" p="207.88 157.57" Z="36" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">4</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s><s font="3" size="10" color="0" face="0">O</s></t>
+<t id="37" p="207.88 171.57" Z="37" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="4" face="0">stereogenic centre</s></t>
+<graphic id="38" Z="38" BoundingBox="221.25 99.43 213.33 99.43" GraphicType="Oval" OvalType="Circle" Center3D="213.33 99.43 0" MajorAxisEnd3D="221.25 99.43 0" MinorAxisEnd3D="213.33 107.35 0" color="4"/>
+<t id="39" p="60.00 201.57" Z="39" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Positional isomers: only the place of OH is different.</s></t>
+</page>
+</CDXML>

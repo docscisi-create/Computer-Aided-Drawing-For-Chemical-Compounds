@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch16_Reaction_Explained.cdxml"
+ BoundingBox="60.00 80.00 408.90 196.60"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="77.68 89.00" Z="12" AS="N"/>
+<n id="13" p="90.15 96.20" Z="13" AS="N"/>
+<n id="14" p="102.62 89.00" Z="14" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="15" p="99.22 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="16" p="90.15 110.60" Z="16" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="17" p="86.75 114.20" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="18" Z="18" B="12" E="13"/>
+<b id="19" Z="19" B="13" E="14" Order="2"/>
+<b id="20" Z="20" B="13" E="16"/>
+</fragment>
+<t id="21" p="92.35 133.60" Z="21" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Ethanoic acid</s></t>
+<fragment id="22">
+<n id="23" p="157.70 100.40" Z="23" AS="N"/>
+<n id="24" p="170.17 93.20" Z="24" AS="N"/>
+<n id="25" p="182.64 100.40" Z="25" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="26" p="179.24 104.00" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="27" Z="27" B="23" E="24"/>
+<b id="28" Z="28" B="24" E="25"/>
+</fragment>
+<t id="29" p="175.77 133.60" Z="29" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Ethanol</s></t>
+<fragment id="30">
+<n id="31" p="274.30 110.60" Z="31" AS="N"/>
+<n id="32" p="286.77 103.40" Z="32" AS="N"/>
+<n id="33" p="286.77 89.00" Z="33" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="34" p="283.37 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="4" face="0">O</s></t></n>
+<n id="35" p="299.24 110.60" Z="35" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="36" p="295.84 114.20" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="4" face="0">O</s></t></n>
+<n id="37" p="311.71 103.40" Z="37" AS="N"/>
+<n id="38" p="324.18 110.60" Z="38" AS="N"/>
+<b id="39" Z="39" B="31" E="32"/>
+<b id="40" Z="40" B="32" E="33" Order="2" color="4"/>
+<b id="41" Z="41" B="32" E="35" color="4"/>
+<b id="42" Z="42" B="35" E="37"/>
+<b id="43" Z="43" B="37" E="38"/>
+</fragment>
+<t id="44" p="299.24 133.60" Z="44" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Ethyl ethanoate</s></t>
+<fragment id="45">
+<n id="46" p="378.23 99.80" Z="46" AS="N" Element="8" NumHydrogens="2" NeedsClean="yes"><t id="47" p="374.83 103.40" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">O</s></t></n>
+</fragment>
+<t id="48" p="383.59 133.60" Z="48" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Water</s></t>
+<arrow id="49" Z="49" BoundingBox="206.84 94.80 250.04 100.80" FillType="None" ArrowheadHead="HalfLeft" ArrowheadType="Solid" HeadSize="1000" ArrowheadCenterSize="875" ArrowheadWidth="250" Head3D="250.04 97.80 0" Tail3D="206.84 97.80 0" Center3D="228.44 177.80 0" MajorAxisEnd3D="250.04 177.80 0" MinorAxisEnd3D="228.44 97.80 0"/>
+<arrow id="50" Z="50" BoundingBox="206.84 98.80 250.04 104.80" FillType="None" ArrowheadHead="HalfLeft" ArrowheadType="Solid" HeadSize="1000" ArrowheadCenterSize="875" ArrowheadWidth="250" Head3D="206.84 101.80 0" Tail3D="250.04 101.80 0" Center3D="228.44 181.80 0" MajorAxisEnd3D="206.84 181.80 0" MinorAxisEnd3D="228.44 101.80 0"/>
+<t id="51" p="139.70 104.30" Z="51" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="12" color="0" face="0">+</s></t>
+<t id="52" p="228.44 92.80" Z="52" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="64">+</s></t>
+<t id="53" p="228.44 116.80" Z="53" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">heat</s></t>
+<t id="54" p="353.44 104.30" Z="54" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="12" color="0" face="0">+</s></t>
+<t id="55" p="60.00 163.60" Z="55" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Atoms on each side: </s><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">4</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s><s font="3" size="10" color="0" face="0">O</s><s font="3" size="10" color="0" face="32">3</s><s font="3" size="10" color="0" face="0">.</s></t>
+<t id="56" p="60.00 178.60" Z="56" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="4" face="0">The ester group –C(=O)–O– (red) joins the acid part to the alcohol part.</s></t>
+<t id="57" p="60.00 193.60" Z="57" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Drawing and explanation only – no yield or laboratory result is reported.</s></t>
+</page>
+</CDXML>

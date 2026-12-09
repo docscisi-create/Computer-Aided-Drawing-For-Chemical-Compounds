@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="FigA08_Alanylglycine.cdxml"
+ BoundingBox="60.00 80.00 165.92 179.00"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="82.42 89.00" Z="12" AS="N" Element="7" NumHydrogens="2" NeedsClean="yes"><t id="13" p="79.02 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">NH</s><s font="3" size="10" color="0" face="32">2</s></t></n>
+<n id="14" p="82.42 103.40" Z="14" AS="N"/>
+<n id="15" p="69.95 110.60" Z="15" AS="N"/>
+<n id="16" p="94.89 110.60" Z="16" AS="N"/>
+<n id="17" p="94.89 125.00" Z="17" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="18" p="91.49 128.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="19" p="107.36 103.40" Z="19" AS="N" Element="7" NumHydrogens="1" NeedsClean="yes"><t id="20" p="103.96 107.00" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">NH</s></t></n>
+<n id="21" p="119.83 110.60" Z="21" AS="N"/>
+<n id="22" p="132.30 103.40" Z="22" AS="N"/>
+<n id="23" p="132.30 89.00" Z="23" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="24" p="128.90 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="25" p="144.77 110.60" Z="25" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="26" p="141.37 114.20" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="27" Z="27" B="12" E="14"/>
+<b id="28" Z="28" B="14" E="15"/>
+<b id="29" Z="29" B="14" E="16"/>
+<b id="30" Z="30" B="16" E="17" Order="2"/>
+<b id="31" Z="31" B="16" E="19" color="4"/>
+<b id="32" Z="32" B="19" E="21"/>
+<b id="33" Z="33" B="21" E="22"/>
+<b id="34" Z="34" B="22" E="23" Order="2"/>
+<b id="35" Z="35" B="22" E="25"/>
+</fragment>
+<t id="36" p="112.96 148.00" Z="36" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Alanylglycine</s></t>
+<t id="37" p="112.96 162.00" Z="37" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">5</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s><s font="3" size="10" color="0" face="0">N</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">O</s><s font="3" size="10" color="0" face="32">3</s></t>
+<t id="38" p="112.96 176.00" Z="38" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">alanine + glycine − H</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">O</s></t>
+</page>
+</CDXML>

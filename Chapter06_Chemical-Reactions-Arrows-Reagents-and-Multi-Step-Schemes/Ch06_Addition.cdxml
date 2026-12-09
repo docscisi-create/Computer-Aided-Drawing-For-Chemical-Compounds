@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch06_Addition.cdxml"
+ BoundingBox="60.00 79.00 267.10 152.00"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="69.95 96.00" Z="12" AS="N"/>
+<n id="13" p="84.35 96.00" Z="13" AS="N"/>
+<b id="14" Z="14" B="12" E="13" Order="2"/>
+</fragment>
+<t id="15" p="77.15 119.00" Z="15" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Ethene</s></t>
+<fragment id="16">
+<n id="17" p="139.75 96.00" Z="17" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="18" p="136.35 99.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">H</s></t></n>
+<n id="19" p="154.15 96.00" Z="19" AS="N" Element="1" NumHydrogens="0" NeedsClean="yes"><t id="20" p="150.75 99.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">H</s></t></n>
+<b id="21" Z="21" B="17" E="19"/>
+</fragment>
+<t id="22" p="146.95 119.00" Z="22" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Hydrogen</s></t>
+<fragment id="23">
+<n id="24" p="242.75 96.00" Z="24" AS="N"/>
+<n id="25" p="257.15 96.00" Z="25" AS="N"/>
+<b id="26" Z="26" B="24" E="25"/>
+</fragment>
+<t id="27" p="249.95 119.00" Z="27" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Ethane</s></t>
+<arrow id="28" Z="28" BoundingBox="179.60 93.00 222.80 99.00" FillType="None" ArrowheadHead="Full" ArrowheadType="Solid" HeadSize="1000" ArrowheadCenterSize="875" ArrowheadWidth="250" Head3D="222.80 96.00 0" Tail3D="179.60 96.00 0" Center3D="201.20 176.00 0" MajorAxisEnd3D="222.80 176.00 0" MinorAxisEnd3D="201.20 96.00 0"/>
+<t id="29" p="109.30 100.50" Z="29" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="12" color="0" face="0">+</s></t>
+<t id="30" p="201.20 89.00" Z="30" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Ni</s></t>
+<t id="31" p="60.00 149.00" Z="31" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Left: </s><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">4</s><s font="3" size="10" color="0" face="0"> + </s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0"> = </s><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">6</s><s font="3" size="10" color="0" face="0">;  right: </s><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">6</s><s font="3" size="10" color="0" face="0">.</s></t>
+</page>
+</CDXML>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch06_AcidBase.cdxml"
+ BoundingBox="60.00 80.00 502.50 166.60"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 542.50 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="77.68 89.00" Z="12" AS="N"/>
+<n id="13" p="90.15 96.20" Z="13" AS="N"/>
+<n id="14" p="102.62 89.00" Z="14" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="15" p="99.22 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="16" p="90.15 110.60" Z="16" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="17" p="86.75 114.20" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="18" Z="18" B="12" E="13"/>
+<b id="19" Z="19" B="13" E="14" Order="2"/>
+<b id="20" Z="20" B="13" E="16"/>
+</fragment>
+<t id="21" p="92.35 133.60" Z="21" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Ethanoic acid</s></t>
+<fragment id="22">
+<n id="23" p="164.49 99.80" Z="23" AS="N" Element="8" NumHydrogens="2" NeedsClean="yes"><t id="24" p="161.09 103.40" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">O</s></t></n>
+</fragment>
+<t id="25" p="169.85 133.60" Z="25" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Water</s></t>
+<fragment id="26">
+<n id="27" p="267.23 89.00" Z="27" AS="N"/>
+<n id="28" p="279.70 96.20" Z="28" AS="N"/>
+<n id="29" p="292.17 89.00" Z="29" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="30" p="288.77 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="31" p="279.70 110.60" Z="31" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes" Charge="-1"><t id="32" p="276.30 114.20" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s><s font="3" size="10" color="0" face="64">−</s></t></n>
+<b id="33" Z="33" B="27" E="28"/>
+<b id="34" Z="34" B="28" E="29" Order="2"/>
+<b id="35" Z="35" B="28" E="31"/>
+</fragment>
+<t id="36" p="281.90 133.60" Z="36" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Ethanoate ion</s></t>
+<fragment id="37">
+<n id="38" p="366.56 99.80" Z="38" AS="N" Element="8" NumHydrogens="3" NeedsClean="yes" Charge="1"><t id="39" p="363.16 103.40" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">3</s><s font="3" size="10" color="0" face="0">O</s><s font="3" size="10" color="0" face="64">+</s></t></n>
+</fragment>
+<t id="40" p="373.85 133.60" Z="40" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Oxonium ion</s></t>
+<arrow id="41" Z="41" BoundingBox="195.00 94.80 238.20 100.80" FillType="None" ArrowheadHead="HalfLeft" ArrowheadType="Solid" HeadSize="1000" ArrowheadCenterSize="875" ArrowheadWidth="250" Head3D="238.20 97.80 0" Tail3D="195.00 97.80 0" Center3D="216.60 177.80 0" MajorAxisEnd3D="238.20 177.80 0" MinorAxisEnd3D="216.60 97.80 0"/>
+<arrow id="42" Z="42" BoundingBox="195.00 98.80 238.20 104.80" FillType="None" ArrowheadHead="HalfLeft" ArrowheadType="Solid" HeadSize="1000" ArrowheadCenterSize="875" ArrowheadWidth="250" Head3D="195.00 101.80 0" Tail3D="238.20 101.80 0" Center3D="216.60 181.80 0" MajorAxisEnd3D="195.00 181.80 0" MinorAxisEnd3D="216.60 101.80 0"/>
+<t id="43" p="139.70 104.30" Z="43" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="12" color="0" face="0">+</s></t>
+<t id="44" p="330.60 104.30" Z="44" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="12" color="0" face="0">+</s></t>
+<t id="45" p="60.00 163.60" Z="45" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Charges are placed on the atoms with the Chemical Symbols palette, not typed as captions.</s></t>
+</page>
+</CDXML>

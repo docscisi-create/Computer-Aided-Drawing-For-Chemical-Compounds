@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch14_Aspirin.cdxml"
+ BoundingBox="60.00 80.00 162.00 223.80"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="88.89 83.00" Z="12" AS="N"/>
+<n id="13" p="88.89 97.40" Z="13" AS="N"/>
+<n id="14" p="76.42 104.60" Z="14" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="15" p="73.02 108.20" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="4" face="0">O</s></t></n>
+<n id="16" p="101.36 104.60" Z="16" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="17" p="97.96 108.20" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="4" face="0">O</s></t></n>
+<n id="18" p="101.36 119.00" Z="18" AS="N"/>
+<n id="19" p="88.89 126.20" Z="19" AS="N"/>
+<n id="20" p="88.89 140.60" Z="20" AS="N"/>
+<n id="21" p="101.36 147.80" Z="21" AS="N"/>
+<n id="22" p="113.84 140.60" Z="22" AS="N"/>
+<n id="23" p="113.84 126.20" Z="23" AS="N"/>
+<n id="24" p="126.31 119.00" Z="24" AS="N"/>
+<n id="25" p="126.31 104.60" Z="25" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="26" p="122.91 108.20" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="5" face="0">O</s></t></n>
+<n id="27" p="138.78 126.20" Z="27" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="28" p="135.38 129.80" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="5" face="0">OH</s></t></n>
+<b id="29" Z="29" B="12" E="13"/>
+<b id="30" Z="30" B="13" E="14" Order="2" color="4"/>
+<b id="31" Z="31" B="13" E="16" color="4"/>
+<b id="32" Z="32" B="16" E="18"/>
+<b id="33" Z="33" B="18" E="19" Order="2"/>
+<b id="34" Z="34" B="19" E="20"/>
+<b id="35" Z="35" B="20" E="21" Order="2"/>
+<b id="36" Z="36" B="21" E="22"/>
+<b id="37" Z="37" B="22" E="23" Order="2"/>
+<b id="38" Z="38" B="23" E="24"/>
+<b id="39" Z="39" B="24" E="25" Order="2" color="5"/>
+<b id="40" Z="40" B="24" E="27" color="5"/>
+<b id="41" Z="41" B="23" E="18"/>
+</fragment>
+<t id="42" p="111.00 164.80" Z="42" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Aspirin</s></t>
+<t id="43" p="111.00 178.80" Z="43" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">9</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">8</s><s font="3" size="10" color="0" face="0">O</s><s font="3" size="10" color="0" face="32">4</s></t>
+<t id="44" p="111.00 192.80" Z="44" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="4" face="0">ester group</s></t>
+<t id="45" p="111.00 206.80" Z="45" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="5" face="0">carboxylic acid group</s></t>
+<t id="46" p="111.00 220.80" Z="46" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">benzene ring</s></t>
+</page>
+</CDXML>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch15_Reading.cdxml"
+ BoundingBox="60.00 80.00 633.90 150.60"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 673.90 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="116.38 89.00" Z="12" AS="N"/>
+<n id="13" p="128.85 96.20" Z="13" AS="N"/>
+<n id="14" p="141.32 89.00" Z="14" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="15" p="137.92 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="16" p="128.85 110.60" Z="16" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="17" p="125.45 114.20" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="18" Z="18" B="12" E="13"/>
+<b id="19" Z="19" B="13" E="14" Order="2"/>
+<b id="20" Z="20" B="13" E="16"/>
+</fragment>
+<t id="21" p="131.05 133.60" Z="21" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">CC(=O)O</s></t>
+<t id="22" p="131.05 147.60" Z="22" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">ethanoic acid: (=O) is a branch</s></t>
+<fragment id="23">
+<n id="24" p="289.18 113.60" Z="24" AS="N"/>
+<n id="25" p="301.65 106.40" Z="25" AS="N"/>
+<n id="26" p="314.12 113.60" Z="26" AS="N"/>
+<n id="27" p="301.65 92.00" Z="27" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="28" p="298.25 95.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="29" Z="29" B="24" E="25"/>
+<b id="30" Z="30" B="25" E="26"/>
+<b id="31" Z="31" B="25" E="27"/>
+</fragment>
+<t id="32" p="301.65 133.60" Z="32" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">CC(C)O</s></t>
+<t id="33" p="301.65 147.60" Z="33" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">propan-2-ol: (C) is a branch</s></t>
+<fragment id="34">
+<n id="35" p="484.12 107.00" Z="35" AS="N"/>
+<n id="36" p="484.12 92.60" Z="36" AS="N"/>
+<n id="37" p="471.65 85.40" Z="37" AS="N"/>
+<n id="38" p="459.18 92.60" Z="38" AS="N"/>
+<n id="39" p="459.18 107.00" Z="39" AS="N"/>
+<n id="40" p="471.65 114.20" Z="40" AS="N"/>
+<b id="41" Z="41" B="35" E="36"/>
+<b id="42" Z="42" B="36" E="37" Order="2"/>
+<b id="43" Z="43" B="37" E="38"/>
+<b id="44" Z="44" B="38" E="39" Order="2"/>
+<b id="45" Z="45" B="39" E="40"/>
+<b id="46" Z="46" B="40" E="35" Order="2"/>
+</fragment>
+<t id="47" p="471.65 133.60" Z="47" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">c1ccccc1</s></t>
+<t id="48" p="471.65 147.60" Z="48" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">benzene: 1 … 1 closes the ring</s></t>
+<fragment id="49">
+<n id="50" p="617.47 107.00" Z="50" AS="N"/>
+<n id="51" p="617.47 92.60" Z="51" AS="N"/>
+<n id="52" p="605.00 85.40" Z="52" AS="N"/>
+<n id="53" p="592.53 92.60" Z="53" AS="N"/>
+<n id="54" p="592.53 107.00" Z="54" AS="N"/>
+<n id="55" p="605.00 114.20" Z="55" AS="N"/>
+<b id="56" Z="56" B="50" E="51"/>
+<b id="57" Z="57" B="51" E="52"/>
+<b id="58" Z="58" B="52" E="53"/>
+<b id="59" Z="59" B="53" E="54"/>
+<b id="60" Z="60" B="54" E="55"/>
+<b id="61" Z="61" B="55" E="50"/>
+</fragment>
+<t id="62" p="605.00 133.60" Z="62" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C1CCCCC1</s></t>
+<t id="63" p="605.00 147.60" Z="63" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">cyclohexane</s></t>
+</page>
+</CDXML>
