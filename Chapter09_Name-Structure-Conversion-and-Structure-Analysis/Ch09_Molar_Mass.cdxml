@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch09_Molar_Mass.cdxml"
+ BoundingBox="60.00 80.00 362.00 194.20"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="125.60 89.00" Z="12" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="13" p="122.20 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<n id="14" p="125.60 103.40" Z="14" AS="N"/>
+<n id="15" p="113.13 110.60" Z="15" AS="N"/>
+<n id="16" p="113.13 125.00" Z="16" AS="N"/>
+<n id="17" p="125.60 132.20" Z="17" AS="N"/>
+<n id="18" p="138.07 125.00" Z="18" AS="N"/>
+<n id="19" p="138.07 110.60" Z="19" AS="N"/>
+<b id="20" Z="20" B="12" E="14"/>
+<b id="21" Z="21" B="14" E="15" Order="2"/>
+<b id="22" Z="22" B="15" E="16"/>
+<b id="23" Z="23" B="16" E="17" Order="2"/>
+<b id="24" Z="24" B="17" E="18"/>
+<b id="25" Z="25" B="18" E="19" Order="2"/>
+<b id="26" Z="26" B="19" E="14"/>
+</fragment>
+<t id="27" p="125.60 149.20" Z="27" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Phenol</s></t>
+<t id="28" p="125.60 163.20" Z="28" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">6</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">6</s><s font="3" size="10" color="0" face="0">O</s></t>
+<t id="29" p="125.60 177.20" Z="29" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">6 × 12.01 + 6 × 1.008 + 16.00</s></t>
+<t id="30" p="125.60 191.20" Z="30" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">= 94.11 g mol</s><s font="3" size="10" color="0" face="64">−1</s></t>
+<fragment id="31">
+<n id="32" p="293.60 89.00" Z="32" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="33" p="290.20 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<n id="34" p="293.60 103.40" Z="34" AS="N"/>
+<n id="35" p="281.13 110.60" Z="35" AS="N"/>
+<n id="36" p="281.13 125.00" Z="36" AS="N"/>
+<n id="37" p="293.60 132.20" Z="37" AS="N"/>
+<n id="38" p="306.07 125.00" Z="38" AS="N"/>
+<n id="39" p="306.07 110.60" Z="39" AS="N"/>
+<b id="40" Z="40" B="32" E="34"/>
+<b id="41" Z="41" B="34" E="35"/>
+<b id="42" Z="42" B="35" E="36"/>
+<b id="43" Z="43" B="36" E="37"/>
+<b id="44" Z="44" B="37" E="38"/>
+<b id="45" Z="45" B="38" E="39"/>
+<b id="46" Z="46" B="39" E="34"/>
+</fragment>
+<t id="47" p="293.60 149.20" Z="47" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Cyclohexanol</s></t>
+<t id="48" p="293.60 163.20" Z="48" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">6</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">12</s><s font="3" size="10" color="0" face="0">O</s></t>
+<t id="49" p="293.60 177.20" Z="49" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">6 × 12.01 + 12 × 1.008 + 16.00</s></t>
+<t id="50" p="293.60 191.20" Z="50" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">= 100.16 g mol</s><s font="3" size="10" color="0" face="64">−1</s></t>
+</page>
+</CDXML>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch09_Practice.cdxml"
+ BoundingBox="60.00 80.00 317.00 164.60"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="77.03 89.00" Z="12" AS="N"/>
+<n id="13" p="89.50 96.20" Z="13" AS="N"/>
+<n id="14" p="101.97 89.00" Z="14" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="15" p="98.57 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="16" p="89.50 110.60" Z="16" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="17" p="86.10 114.20" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="18" Z="18" B="12" E="13"/>
+<b id="19" Z="19" B="13" E="14" Order="2"/>
+<b id="20" Z="20" B="13" E="16"/>
+</fragment>
+<t id="21" p="91.70 133.60" Z="21" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">ethanoic acid</s></t>
+<t id="22" p="91.70 147.60" Z="22" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">2</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">4</s><s font="3" size="10" color="0" face="0">O</s><s font="3" size="10" color="0" face="32">2</s></t>
+<t id="23" p="91.70 161.60" Z="23" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">60.05 g mol</s><s font="3" size="10" color="0" face="64">−1</s></t>
+<fragment id="24">
+<n id="25" p="218.15 89.73" Z="25" AS="N"/>
+<n id="26" p="231.76 85.02" Z="26" AS="N"/>
+<n id="27" p="242.64 94.44" Z="27" AS="N"/>
+<n id="28" p="256.25 89.73" Z="28" AS="N"/>
+<n id="29" p="239.92 108.58" Z="29" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="30" p="236.52 112.18" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<b id="31" Z="31" B="25" E="26"/>
+<b id="32" Z="32" B="26" E="27"/>
+<b id="33" Z="33" B="27" E="28"/>
+<b id="34" Z="34" B="27" E="29" Order="2"/>
+</fragment>
+<t id="35" p="237.20 133.60" Z="35" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">butan-2-one</s></t>
+<t id="36" p="237.20 147.60" Z="36" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">4</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">8</s><s font="3" size="10" color="0" face="0">O</s></t>
+<t id="37" p="237.20 161.60" Z="37" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Mol. Wt. 72.11;  Exact Mass 72.06</s></t>
+</page>
+</CDXML>

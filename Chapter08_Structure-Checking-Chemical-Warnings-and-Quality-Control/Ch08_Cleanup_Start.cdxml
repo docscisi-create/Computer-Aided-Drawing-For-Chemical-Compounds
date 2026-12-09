@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch08_Cleanup_Start.cdxml"
+ BoundingBox="60.00 80.00 278.50 134.68"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="92.78 90.20" Z="12" AS="N"/>
+<n id="13" p="105.31 83.00" Z="13" AS="N"/>
+<n id="14" p="123.02 86.60" Z="14" AS="N"/>
+<n id="15" p="117.69 104.60" Z="15" AS="N"/>
+<n id="16" p="106.46 114.68" Z="16" AS="N"/>
+<n id="17" p="89.18 102.44" Z="17" AS="N"/>
+<b id="18" Z="18" B="12" E="13"/>
+<b id="19" Z="19" B="13" E="14"/>
+<b id="20" Z="20" B="14" E="15"/>
+<b id="21" Z="21" B="15" E="16"/>
+<b id="22" Z="22" B="16" E="17"/>
+<b id="23" Z="23" B="17" E="12"/>
+</fragment>
+<t id="24" p="106.10 131.68" Z="24" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Untidy cyclohexane</s></t>
+<fragment id="25">
+<n id="26" p="219.88 109.64" Z="26" AS="N"/>
+<n id="27" p="232.35 102.44" Z="27" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="28" p="228.95 106.04" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="4" face="0">O</s></t></n>
+<n id="29" p="244.82 109.64" Z="29" AS="N"/>
+<n id="30" p="232.35 88.04" Z="30" AS="N"/>
+<b id="31" Z="31" B="26" E="27"/>
+<b id="32" Z="32" B="27" E="29"/>
+<b id="33" Z="33" B="27" E="30"/>
+</fragment>
+<t id="34" p="232.35 131.68" Z="34" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">O with three bonds</s></t>
+</page>
+</CDXML>

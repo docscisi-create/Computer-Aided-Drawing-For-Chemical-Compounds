@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch08_Carbonyl_Position_Start.cdxml"
+ BoundingBox="60.00 80.00 110.90 144.60"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="72.98 110.60" Z="12" AS="N"/>
+<n id="13" p="85.45 103.40" Z="13" AS="N"/>
+<n id="14" p="97.92 110.60" Z="14" AS="N"/>
+<n id="15" p="85.45 89.00" Z="15" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="16" p="82.05 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="4" face="0">O</s></t></n>
+<b id="17" Z="17" B="12" E="13"/>
+<b id="18" Z="18" B="13" E="14"/>
+<b id="19" Z="19" B="13" E="15" Order="2" color="4"/>
+</fragment>
+<t id="20" p="85.45 127.60" Z="20" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Propanal ?</s></t>
+<t id="21" p="85.45 141.60" Z="21" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">3</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">6</s><s font="3" size="10" color="0" face="0">O</s></t>
+</page>
+</CDXML>

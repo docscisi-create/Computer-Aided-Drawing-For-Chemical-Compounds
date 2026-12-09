@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="FigA05_Toluene_Derivatives.cdxml"
+ BoundingBox="60.00 80.00 224.90 299.80"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="78.55 89.60" Z="12" AS="N"/>
+<n id="13" p="78.55 104.00" Z="13" AS="N"/>
+<n id="14" p="66.08 111.20" Z="14" AS="N"/>
+<n id="15" p="66.08 125.60" Z="15" AS="N"/>
+<n id="16" p="78.55 132.80" Z="16" AS="N"/>
+<n id="17" p="91.02 125.60" Z="17" AS="N"/>
+<n id="18" p="91.02 111.20" Z="18" AS="N"/>
+<b id="19" Z="19" B="12" E="13"/>
+<b id="20" Z="20" B="13" E="14" Order="2"/>
+<b id="21" Z="21" B="14" E="15"/>
+<b id="22" Z="22" B="15" E="16" Order="2"/>
+<b id="23" Z="23" B="16" E="17"/>
+<b id="24" Z="24" B="17" E="18" Order="2"/>
+<b id="25" Z="25" B="18" E="13"/>
+</fragment>
+<t id="26" p="78.55 156.40" Z="26" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Toluene</s></t>
+<t id="27" p="78.55 170.40" Z="27" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">7</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">8</s></t>
+<fragment id="28">
+<n id="29" p="198.97 89.00" Z="29" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="30" p="195.57 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<n id="31" p="186.50 96.20" Z="31" AS="N"/>
+<n id="32" p="174.03 89.00" Z="32" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="33" p="170.63 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="34" p="186.50 110.60" Z="34" AS="N"/>
+<n id="35" p="174.03 117.80" Z="35" AS="N"/>
+<n id="36" p="174.03 132.20" Z="36" AS="N"/>
+<n id="37" p="186.50 139.40" Z="37" AS="N"/>
+<n id="38" p="198.97 132.20" Z="38" AS="N"/>
+<n id="39" p="198.97 117.80" Z="39" AS="N"/>
+<b id="40" Z="40" B="29" E="31"/>
+<b id="41" Z="41" B="31" E="32" Order="2"/>
+<b id="42" Z="42" B="31" E="34"/>
+<b id="43" Z="43" B="34" E="35" Order="2"/>
+<b id="44" Z="44" B="35" E="36"/>
+<b id="45" Z="45" B="36" E="37" Order="2"/>
+<b id="46" Z="46" B="37" E="38"/>
+<b id="47" Z="47" B="38" E="39" Order="2"/>
+<b id="48" Z="48" B="39" E="34"/>
+</fragment>
+<t id="49" p="189.90 156.40" Z="49" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Benzoic acid</s></t>
+<t id="50" p="189.90 170.40" Z="50" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">7</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">6</s><s font="3" size="10" color="0" face="0">O</s><s font="3" size="10" color="0" face="32">2</s></t>
+<fragment id="51">
+<n id="52" p="78.55 216.00" Z="52" AS="N"/>
+<n id="53" p="78.55 230.40" Z="53" AS="N"/>
+<n id="54" p="66.08 237.60" Z="54" AS="N"/>
+<n id="55" p="66.08 252.00" Z="55" AS="N"/>
+<n id="56" p="78.55 259.20" Z="56" AS="N"/>
+<n id="57" p="91.02 252.00" Z="57" AS="N"/>
+<n id="58" p="91.02 237.60" Z="58" AS="N"/>
+<b id="59" Z="59" B="52" E="53"/>
+<b id="60" Z="60" B="53" E="54" Order="2"/>
+<b id="61" Z="61" B="54" E="55"/>
+<b id="62" Z="62" B="55" E="56" Order="2"/>
+<b id="63" Z="63" B="56" E="57"/>
+<b id="64" Z="64" B="57" E="58" Order="2"/>
+<b id="65" Z="65" B="58" E="53"/>
+</fragment>
+<t id="66" p="78.55 282.80" Z="66" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Toluene</s></t>
+<t id="67" p="78.55 296.80" Z="67" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">7</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">8</s></t>
+<fragment id="68">
+<n id="69" p="202.87 215.40" Z="69" AS="N" Element="8" NumHydrogens="0" NeedsClean="yes"><t id="70" p="199.47 219.00" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">O</s></t></n>
+<n id="71" p="190.40 222.60" Z="71" AS="N"/>
+<n id="72" p="190.40 237.00" Z="72" AS="N"/>
+<n id="73" p="177.93 244.20" Z="73" AS="N"/>
+<n id="74" p="177.93 258.60" Z="74" AS="N"/>
+<n id="75" p="190.40 265.80" Z="75" AS="N"/>
+<n id="76" p="202.87 258.60" Z="76" AS="N"/>
+<n id="77" p="202.87 244.20" Z="77" AS="N"/>
+<b id="78" Z="78" B="69" E="71" Order="2"/>
+<b id="79" Z="79" B="71" E="72"/>
+<b id="80" Z="80" B="72" E="73" Order="2"/>
+<b id="81" Z="81" B="73" E="74"/>
+<b id="82" Z="82" B="74" E="75" Order="2"/>
+<b id="83" Z="83" B="75" E="76"/>
+<b id="84" Z="84" B="76" E="77" Order="2"/>
+<b id="85" Z="85" B="77" E="72"/>
+</fragment>
+<t id="86" p="192.60 282.80" Z="86" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">Benzaldehyde</s></t>
+<t id="87" p="192.60 296.80" Z="87" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">7</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">6</s><s font="3" size="10" color="0" face="0">O</s></t>
+<arrow id="88" Z="88" BoundingBox="107.10 108.20 150.30 114.20" FillType="None" ArrowheadHead="Full" ArrowheadType="Solid" HeadSize="1000" ArrowheadCenterSize="875" ArrowheadWidth="250" Head3D="150.30 111.20 0" Tail3D="107.10 111.20 0" Center3D="128.70 191.20 0" MajorAxisEnd3D="150.30 191.20 0" MinorAxisEnd3D="128.70 111.20 0"/>
+<arrow id="89" Z="89" BoundingBox="107.10 234.60 150.30 240.60" FillType="None" ArrowheadHead="Full" ArrowheadType="Solid" HeadSize="1000" ArrowheadCenterSize="875" ArrowheadWidth="250" Head3D="150.30 237.60 0" Tail3D="107.10 237.60 0" Center3D="128.70 317.60 0" MajorAxisEnd3D="150.30 317.60 0" MinorAxisEnd3D="128.70 237.60 0"/>
+<t id="90" p="128.70 104.20" Z="90" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">COOH</s></t>
+<t id="91" p="128.70 230.60" Z="91" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">CHO</s></t>
+</page>
+</CDXML>

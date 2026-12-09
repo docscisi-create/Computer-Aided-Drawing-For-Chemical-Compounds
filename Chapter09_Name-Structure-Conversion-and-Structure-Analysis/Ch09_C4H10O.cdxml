@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "http://www.cambridgesoft.com/xml/cdxml.dtd" >
+<CDXML
+ CreationProgram="build_exercise_files.py (Computer-Aided Drawing For Chemical Compounds - E. J. Baker, Y. M. Mohialden, R. M. Abdul-Amir)"
+ Name="Ch09_C4H10O.cdxml"
+ BoundingBox="60.00 80.00 485.68 181.80"
+ LabelFont="3" LabelSize="10" LabelFace="96"
+ CaptionFont="3" CaptionSize="10"
+ HashSpacing="2.5" MarginWidth="1.6" LineWidth="0.6" BoldWidth="2"
+ BondLength="14.4" BondSpacing="18" ChainAngle="120"
+ LabelJustification="Auto" CaptionJustification="Left"
+ PrintMargins="36 36 36 36" color="0" bgcolor="1">
+<colortable>
+<color r="1" g="1" b="1"/>
+<color r="0" g="0" b="0"/>
+<color r="0.8" g="0.12" b="0.12"/>
+<color r="0.12" g="0.31" b="0.82"/>
+<color r="0.08" g="0.55" b="0.24"/>
+<color r="0.47" g="0.47" b="0.47"/>
+<color r="0.9" g="0.47" b="0"/>
+</colortable>
+<fonttable>
+<font id="3" charset="iso-8859-1" name="Arial"/>
+</fonttable>
+<page id="1" BoundingBox="0 0 540.00 719.75" HeaderPosition="36" FooterPosition="36"
+ PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="11">
+<n id="12" p="63.00 101.00" Z="12" AS="N"/>
+<n id="13" p="75.47 93.80" Z="13" AS="N"/>
+<n id="14" p="87.94 101.00" Z="14" AS="N"/>
+<n id="15" p="100.41 93.80" Z="15" AS="N"/>
+<n id="16" p="112.88 101.00" Z="16" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="17" p="109.48 104.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="18" Z="18" B="12" E="13"/>
+<b id="19" Z="19" B="13" E="14"/>
+<b id="20" Z="20" B="14" E="15"/>
+<b id="21" Z="21" B="15" E="16"/>
+</fragment>
+<t id="22" p="93.54 134.80" Z="22" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">butan-1-ol</s></t>
+<t id="23" p="93.54 148.80" Z="23" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">4</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s><s font="3" size="10" color="0" face="0">O</s></t>
+<fragment id="24">
+<n id="25" p="168.23 90.33" Z="25" AS="N"/>
+<n id="26" p="181.84 85.62" Z="26" AS="N"/>
+<n id="27" p="192.73 95.04" Z="27" AS="N"/>
+<n id="28" p="206.33 90.33" Z="28" AS="N"/>
+<n id="29" p="190.00 109.18" Z="29" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="30" p="179.80 112.78" LabelJustification="Right" LabelAlignment="Right"><s font="3" size="10" color="0" face="0">HO</s></t></n>
+<b id="31" Z="31" B="25" E="26"/>
+<b id="32" Z="32" B="26" E="27"/>
+<b id="33" Z="33" B="27" E="28"/>
+<b id="34" Z="34" B="27" E="29"/>
+</fragment>
+<t id="35" p="187.28 134.80" Z="35" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">butan-2-ol</s></t>
+<t id="36" p="187.28 148.80" Z="36" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">4</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s><s font="3" size="10" color="0" face="0">O</s></t>
+<fragment id="37">
+<n id="38" p="273.88 93.97" Z="38" AS="N"/>
+<n id="39" p="287.49 98.69" Z="39" AS="N"/>
+<n id="40" p="290.21 112.83" Z="40" AS="N"/>
+<n id="41" p="298.38 89.26" Z="41" AS="N"/>
+<n id="42" p="311.98 93.97" Z="42" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="43" p="308.58 97.57" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="44" Z="44" B="38" E="39"/>
+<b id="45" Z="45" B="39" E="40"/>
+<b id="46" Z="46" B="39" E="41"/>
+<b id="47" Z="47" B="41" E="42"/>
+</fragment>
+<t id="48" p="298.53 134.80" Z="48" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">2-methylpropan-1-ol</s></t>
+<t id="49" p="298.53 148.80" Z="49" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">4</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s><s font="3" size="10" color="0" face="0">O</s></t>
+<fragment id="50">
+<n id="51" p="420.23 103.40" Z="51" AS="N"/>
+<n id="52" p="434.63 103.40" Z="52" AS="N"/>
+<n id="53" p="449.03 103.40" Z="53" AS="N"/>
+<n id="54" p="434.63 117.80" Z="54" AS="N"/>
+<n id="55" p="434.63 89.00" Z="55" AS="N" Element="8" NumHydrogens="1" NeedsClean="yes"><t id="56" p="431.23 92.60" LabelJustification="Left" LabelAlignment="Left"><s font="3" size="10" color="0" face="0">OH</s></t></n>
+<b id="57" Z="57" B="51" E="52"/>
+<b id="58" Z="58" B="52" E="53"/>
+<b id="59" Z="59" B="52" E="54"/>
+<b id="60" Z="60" B="52" E="55"/>
+</fragment>
+<t id="61" p="434.63 134.80" Z="61" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">2-methylpropan-2-ol</s></t>
+<t id="62" p="434.63 148.80" Z="62" Justification="Center" CaptionJustification="Center" InterpretChemically="no"><s font="3" size="10" color="0" face="0">C</s><s font="3" size="10" color="0" face="32">4</s><s font="3" size="10" color="0" face="0">H</s><s font="3" size="10" color="0" face="32">10</s><s font="3" size="10" color="0" face="0">O</s></t>
+<t id="63" p="60.00 178.80" Z="63" Justification="Left" CaptionJustification="Left" InterpretChemically="no"><s font="3" size="10" color="0" face="0">One formula, four structures, four names.</s></t>
+</page>
+</CDXML>
