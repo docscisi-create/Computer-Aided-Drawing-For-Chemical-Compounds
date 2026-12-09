@@ -1,0 +1,11 @@
+*.cdxml text eol=lf
+*.mol text eol=lf
+*.sdf text eol=lf
+*.smi text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.png binary
+*.gif binary
+*.cdx binary
